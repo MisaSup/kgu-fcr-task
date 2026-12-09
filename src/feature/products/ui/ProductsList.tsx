@@ -2,6 +2,7 @@ import { useEffect, useState, type FC } from "react";
 import { productsSchema, type Product } from "../model/types";
 import { ProductCard } from "./ProductCard";
 import classes from "./ProductsList.module.css";
+import { api } from "../../../shared/api";
 
 export const ProductsList: FC = () => {
   const [products, setProducts] = useState<Product[]>([]);
@@ -11,32 +12,14 @@ export const ProductsList: FC = () => {
   useEffect(() => {
     const controller = new AbortController();
 
-    async function fetchProducts() {
-      try {
-        const response = await fetch("/api/products", {
-          signal: controller.signal,
-        });
-
-        if (!response.ok) {
-          throw new Error(`Не удалось загрузить товары: ${response.status}`);
-        }
-
-        const result = productsSchema.safeParse(await response.json());
-
-        if (!result.success) {
-          throw new Error("Получены некорректные данные о товарах");
-        }
-
-        setProducts(result.data);
-      } catch (err) {
+    api
+      .get("/products", productsSchema, controller.signal)
+      .then(setProducts)
+      .catch((err: unknown) => {
         if (err instanceof DOMException && err.name === "AbortError") return;
         setError(err instanceof Error ? err.message : "Неизвестная ошибка");
-      } finally {
-        setIsLoading(false);
-      }
-    }
-
-    fetchProducts();
+      })
+      .finally(() => setIsLoading(false));
 
     return () => controller.abort();
   }, []);
