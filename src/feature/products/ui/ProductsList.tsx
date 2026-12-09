@@ -3,13 +3,7 @@ import { productsSchema, type Product } from "../model/types";
 import { ProductCard } from "./ProductCard";
 import classes from "./ProductsList.module.css";
 
-interface Props {
-  removeFromCart: (product: Product) => void;
-  addToCart: (product: Product) => void;
-  cart: Product[];
-}
-
-export const ProductsList: FC<Props> = ({ removeFromCart, addToCart, cart }) => {
+export const ProductsList: FC = () => {
   const [products, setProducts] = useState<Product[]>([]);
   const [isLoading, setIsLoading] = useState(true);
   const [error, setError] = useState<string | null>(null);
@@ -58,12 +52,7 @@ export const ProductsList: FC<Props> = ({ removeFromCart, addToCart, cart }) => 
       <ul className={classes.grid}>
         {products.map((product) => (
           <li key={product.id}>
-            <ProductCard
-              product={product}
-              removeFromCart={removeFromCart}
-              addToCart={addToCart}
-              cart={cart}
-            />
+            <ProductCard product={product} />
           </li>
         ))}
       </ul>

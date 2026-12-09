@@ -1,13 +1,10 @@
 import { Badge, Menu } from "@mantine/core";
-import type { Product } from "../../products";
+import { Fragment } from "react";
 import CartItem from "./CartItem";
+import { useCart } from "../model/useCart";
 
-type CartProps = {
-  removeFromCart: (product: Product) => void;
-  cart: Product[];
-};
-
-export function Cart({ cart, removeFromCart }: CartProps) {
+export function Cart() {
+  const { cart } = useCart();
   const hasCartItems = Boolean(cart.length);
   return (
     <Menu>
@@ -20,10 +17,10 @@ export function Cart({ cart, removeFromCart }: CartProps) {
         {!hasCartItems && <Menu.Label>В корзине пока пусто</Menu.Label>}
         {hasCartItems &&
           cart.map((item) => (
-            <>
+            <Fragment key={item.id}>
               <Menu.Divider />
-              <CartItem key={item.id} product={item} removeFromCart={removeFromCart} />
-            </>
+              <CartItem product={item} />
+            </Fragment>
           ))}
       </Menu.Dropdown>
     </Menu>

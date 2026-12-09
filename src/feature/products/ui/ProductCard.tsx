@@ -3,17 +3,17 @@ import { notifications } from "@mantine/notifications";
 import type { Product } from "../model/types";
 import classes from "./ProductCard.module.css";
 import { IconDots, IconTrash } from "@tabler/icons-react";
+import { useCart } from "../../cart/model/useCart";
 
 type ProductCardProps = {
   product: Product;
-  removeFromCart: (product: Product) => void;
-  addToCart: (product: Product) => void;
-  cart: Product[];
 };
 
-export function ProductCard({ product, removeFromCart, addToCart, cart }: ProductCardProps) {
+export function ProductCard({ product }: ProductCardProps) {
+  const { cart, add, remove } = useCart();
+
   const handleDelete = () => {
-    removeFromCart(product);
+    remove(product);
     notifications.show({
       title: "Удалено",
       message: `Товар «${product.title}» удалён`,
@@ -22,7 +22,7 @@ export function ProductCard({ product, removeFromCart, addToCart, cart }: Produc
   };
 
   const handleAddToCart = () => {
-    addToCart(product);
+    add(product);
     notifications.show({
       title: "Добавлено в корзину",
       message: product.title,
