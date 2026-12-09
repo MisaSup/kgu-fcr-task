@@ -17,7 +17,7 @@ export class ApiError extends Error {
 async function request<T>(
   method: HttpMethod,
   path: string,
-  schema: ZodType<T>,
+  schema?: ZodType<T>,
   body?: unknown,
   signal?: AbortSignal,
 ): Promise<T> {
@@ -33,6 +33,10 @@ async function request<T>(
       response.status,
       `Запрос «${method} ${path}» завершился ошибкой ${response.status}`,
     );
+  }
+
+  if (schema === undefined || response.status === 204) {
+    return undefined as T;
   }
 
   const parsed = schema.safeParse(await response.json());
@@ -51,5 +55,5 @@ export const api = {
     request("POST", path, schema, body),
   put: <T>(path: string, body: unknown, schema: ZodType<T>) =>
     request("PUT", path, schema, body),
-  delete: <T>(path: string, schema: ZodType<T>) => request("DELETE", path, schema),
+  delete: <T = void>(path: string, schema?: ZodType<T>) => request<T>("DELETE", path, schema),
 };

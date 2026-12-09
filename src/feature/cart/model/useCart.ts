@@ -4,8 +4,8 @@ import type { Product } from "../../products";
 export interface CartContextValue {
   cart: Product[];
   isLoading: boolean;
-  add: (product: Product) => Promise<void>;
-  remove: (product: Product) => Promise<void>;
+  add: (product: Product) => Promise<Product>;
+  remove: (product: Product) => Promise<Product>;
 }
 
 export const CartContext = createContext<CartContextValue | null>(null);
