@@ -6,12 +6,15 @@ import "@mantine/core/styles.css";
 import "@mantine/notifications/styles.css";
 import "./index.css";
 import App from "./App.tsx";
+import { ThemeProvider } from "./shared/theme";
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
     <MantineProvider>
-      <Notifications position="top-right" />
-      <App />
+      <ThemeProvider>
+        <Notifications position="top-right" />
+        <App />
+      </ThemeProvider>
     </MantineProvider>
   </StrictMode>,
 );
