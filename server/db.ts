@@ -13,11 +13,13 @@ export type Product = {
 
 export type Db = {
   products: Product[];
+  cart: string[];
 };
 
 export async function readDb(): Promise<Db> {
   const raw = await readFile(dbPath, "utf8");
-  return JSON.parse(raw) as Db;
+  const db = JSON.parse(raw) as Partial<Db>;
+  return { products: db.products ?? [], cart: db.cart ?? [] };
 }
 
 export async function writeDb(db: Db): Promise<void> {
