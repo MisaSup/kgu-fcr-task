@@ -108,12 +108,15 @@ cart.post("/", async (c) => {
     return c.json({ message: "Product not found" }, 404);
   }
 
-  if (!db.cart.includes(product.id)) {
-    db.cart.push(product.id);
-    await writeDb(db);
+  if (db.cart.includes(product.id)) {
+    return c.json(product);
   }
 
-  return c.json(toCart(db));
+  db.cart.push(product.id);
+  await writeDb(db);
+
+  c.header("Location", `/api/cart/${product.id}`);
+  return c.json(product, 201);
 });
 
 cart.delete("/:id", async (c) => {
@@ -129,7 +132,7 @@ cart.delete("/:id", async (c) => {
   db.cart.splice(index, 1);
   await writeDb(db);
 
-  return c.json(toCart(db));
+  return c.body(null, 204);
 });
 
 app.route("/api/cart", cart);
