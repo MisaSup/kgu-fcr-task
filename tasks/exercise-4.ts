@@ -5,7 +5,7 @@ Intro:
     As we introduced "type" to both User and Admin
     it's now easier to distinguish between them.
     Once object type checking logic was extracted
-    into separate functions isUser and isAdmin -
+    into separate functions isAdmin and isUser -
     logPerson function got new type errors.
 
 Exercise:
@@ -38,11 +38,11 @@ export const persons: Person[] = [
     { type: 'admin', name: 'Bruce Willis', age: 64, role: 'World saver' }
 ];
 
-export function isAdmin(person: Person) {
+export function isAdmin(person: Person): person is Admin {
     return person.type === 'admin';
 }
 
-export function isUser(person: Person) {
+export function isUser(person: Person): person is User {
     return person.type === 'user';
 }
 
