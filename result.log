@@ -1,0 +1,147 @@
+TAP version 13
+# Hello, World!
+# Subtest: task-00 helloWorld
+ok 1 - task-00 helloWorld
+  ---
+  duration_ms: 3.618442
+  type: 'test'
+  ...
+# Subtest: task-01 getString
+ok 2 - task-01 getString
+  ---
+  duration_ms: 0.24621
+  type: 'test'
+  ...
+# Subtest: task-02 getLength, getFirst, getLast, pushElement, popElement
+    # Subtest: getLength
+    ok 1 - getLength
+      ---
+      duration_ms: 0.24624
+      type: 'test'
+      ...
+    # Subtest: getFirst
+    ok 2 - getFirst
+      ---
+      duration_ms: 0.169186
+      type: 'test'
+      ...
+    # Subtest: getLast
+    ok 3 - getLast
+      ---
+      duration_ms: 0.166341
+      type: 'test'
+      ...
+    # Subtest: pushElement
+    ok 4 - pushElement
+      ---
+      duration_ms: 0.99662
+      type: 'test'
+      ...
+    # Subtest: popElement
+    ok 5 - popElement
+      ---
+      duration_ms: 0.206706
+      type: 'test'
+      ...
+    1..5
+ok 3 - task-02 getLength, getFirst, getLast, pushElement, popElement
+  ---
+  duration_ms: 2.877239
+  type: 'test'
+  ...
+# Subtest: task-03 getAnimalDescription
+ok 4 - task-03 getAnimalDescription
+  ---
+  duration_ms: 0.381382
+  type: 'test'
+  ...
+# Subtest: task-04 getObjKeys, getObjValues
+    # Subtest: getObjKeys
+    ok 1 - getObjKeys
+      ---
+      duration_ms: 0.350684
+      type: 'test'
+      ...
+    # Subtest: getObjValues
+    ok 2 - getObjValues
+      ---
+      duration_ms: 0.159478
+      type: 'test'
+      ...
+    1..2
+ok 5 - task-04 getObjKeys, getObjValues
+  ---
+  duration_ms: 1.027368
+  type: 'test'
+  ...
+# Subtest: task-05 patchObj
+ok 6 - task-05 patchObj
+  ---
+  duration_ms: 0.418341
+  type: 'test'
+  ...
+# Subtest: task-06 deleteItem
+    # Subtest: delete non existing item
+    ok 1 - delete non existing item
+      ---
+      duration_ms: 0.24668
+      type: 'test'
+      ...
+    # Subtest: delete existing item
+    ok 2 - delete existing item
+      ---
+      duration_ms: 0.214721
+      type: 'test'
+      ...
+    1..2
+ok 7 - task-06 deleteItem
+  ---
+  duration_ms: 0.979357
+  type: 'test'
+  ...
+# Subtest: task-07 multiplyByTwo
+ok 8 - task-07 multiplyByTwo
+  ---
+  duration_ms: 0.214681
+  type: 'test'
+  ...
+# Subtest: task-08 getAssessments
+ok 9 - task-08 getAssessments
+  ---
+  duration_ms: 0.550708
+  type: 'test'
+  ...
+# Subtest: task-09 hasBoolean, isStringArray
+    # Subtest: hasBoolean
+    ok 1 - hasBoolean
+      ---
+      duration_ms: 0.195725
+      type: 'test'
+      ...
+    # Subtest: isStringArray
+    ok 2 - isStringArray
+      ---
+      duration_ms: 0.165259
+      type: 'test'
+      ...
+    1..2
+ok 10 - task-09 hasBoolean, isStringArray
+  ---
+  duration_ms: 1.740177
+  type: 'test'
+  ...
+# Subtest: task-10 return2007
+ok 11 - task-10 return2007
+  ---
+  duration_ms: 0.218948
+  type: 'test'
+  ...
+1..11
+# tests 22
+# suites 0
+# pass 22
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 117.617858
