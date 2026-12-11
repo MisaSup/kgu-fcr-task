@@ -1,3 +1,4 @@
+
 /*
 
 Intro:
@@ -31,7 +32,9 @@ interface Admin {
     role: string;
 }
 
-type PowerUser = unknown;
+type PowerUser = Omit<User, 'type'> & Omit<Admin, 'type'> & {
+    type: 'powerUser';
+};
 
 export type Person = User | Admin | PowerUser;
 
@@ -62,16 +65,20 @@ function isPowerUser(person: Person): person is PowerUser {
 }
 
 export function logPerson(person: Person) {
-    let additionalInformation: string = '';
+    let additionalInformation = '';
+
     if (isAdmin(person)) {
         additionalInformation = person.role;
     }
+
     if (isUser(person)) {
         additionalInformation = person.occupation;
     }
+
     if (isPowerUser(person)) {
         additionalInformation = `${person.role}, ${person.occupation}`;
     }
+
     console.log(`${person.name}, ${person.age}, ${additionalInformation}`);
 }
 
