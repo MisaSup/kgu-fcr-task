@@ -29,7 +29,15 @@ export interface IPerson {
 }
 
 export class Person implements IPerson {
-    // TODO: add fields, constructor and getFullName()
+    constructor(
+        private firstName: string,
+        private lastName: string,
+        protected birthDate: Date
+    ) {}
+
+    public getFullName(): string {
+        return this.firstName + ' ' + this.lastName;
+    }
 }
 
 const person = new Person('Max', 'Mustermann', new Date(1990, 0, 1));
