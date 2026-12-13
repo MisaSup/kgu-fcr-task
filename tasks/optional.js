@@ -8,8 +8,8 @@
 */
 
 export const factorial = (n) => {
-
-}
+    return n <= 1 ? 1 : n * factorial(n - 1);
+};
 
 /*
     task-optional-01
@@ -22,8 +22,9 @@ export const factorial = (n) => {
 */
 
 export const fibonacci = (index) => {
-
-}
+    if (index < 0) return -1;
+    return index < 2 ? index : fibonacci(index - 1) + fibonacci(index - 2);
+};
 
 /*
     task-optional-02
@@ -33,8 +34,8 @@ export const fibonacci = (index) => {
 */
 
 export const isFalsy = (value) => {
-    
-}
+    return !value;
+};
 
 /*
     task-optional-03
@@ -46,8 +47,8 @@ export const isFalsy = (value) => {
 */
 
 export const palindrome = (str) => {
-
-}
+    return [...str].reverse().join('') === str;
+};
 
 /*
     task-optional-04
@@ -65,8 +66,12 @@ export const palindrome = (str) => {
 */
 
 export const keepRepeated = (str) => {
-
-}
+    const counts = new Map();
+    for (const char of str.toLowerCase()) {
+        counts.set(char, (counts.get(char) ?? 0) + 1);
+    }
+    return [...str].filter(char => counts.get(char.toLowerCase()) > 1).join('');
+};
 
 /*
     task-optional-05
@@ -84,6 +89,15 @@ export const keepRepeated = (str) => {
 */
 
 export const uniqueChars = (str) => {
-
-}
+    const seen = new Set();
+    let result = '';
+    for (const char of str) {
+        const key = char.toLowerCase();
+        if (!seen.has(key)) {
+            seen.add(key);
+            result += char;
+        }
+    }
+    return result;
+};
 
