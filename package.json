@@ -1,0 +1,13 @@
+{
+  "name": "cat-01",
+  "private": true,
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --outfile=dist/index.js --format=esm",
+    "dev": "esbuild src/index.ts --bundle --outfile=dist/index.js --format=esm --servedir=.",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^7.0.2"
+  }
+}

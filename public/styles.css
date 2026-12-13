@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  background: #edf4f2;
+  color: #123734;
+  font: 16px/1.5 system-ui, sans-serif;
+  display: grid;
+  place-items: center;
+  min-height: 100svh;
+}
+main {
+  margin: 1rem;
+  padding: clamp(1rem, 5vw, 2rem);
+  max-width: 24rem;
+  background: white;
+  border-radius: 1rem;
+}
+h1 { margin: 0; }
