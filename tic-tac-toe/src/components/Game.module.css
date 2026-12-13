@@ -1,0 +1,35 @@
+.container {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: 20px;
+  background-color: #ffffff;
+  border: 1px solid #e9ecef;
+  border-radius: 16px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.05);
+}
+
+.layout {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.boardSection {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.historySection {
+  flex: 1;
+  min-width: 210px;
+}
+
+.historyList {
+  margin: 8px 0 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
