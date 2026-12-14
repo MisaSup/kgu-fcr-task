@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Анкета вступления — Замок Дружбы</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="site-header">
+      <a href="index.html" class="brand">
+        <img src="assets/logo.svg" alt="Логотип клуба Замок Дружбы">
+        <div class="brand-text">
+          <span class="brand-title">Замок Дружбы</span>
+          <span class="brand-sub">Книжный клуб Понивилля</span>
+        </div>
+      </a>
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html" class="nav-link">Главная</a>
+        <a href="form.html" class="nav-link active">Анкета</a>
+        <a href="profile.html" class="nav-link">Профиль</a>
+      </nav>
+    </header>
+
+    <main class="main-content">
+      <section class="card">
+        <span class="badge">📝 Заявка в клуб</span>
+        <h1>Анкета читательницы</h1>
+        <p>Заполните поля ниже, чтобы получить читательский билет Замка Дружбы.</p>
+
+        <form class="club-form" action="profile.html" method="get">
+          <div class="field">
+            <label for="full-name">Имя</label>
+            <input type="text" id="full-name" name="fullName" placeholder="Например: Дарья Лица" required>
+          </div>
+
+          <div class="field">
+            <label for="nickname">Прозвище в клубе</label>
+            <input type="text" id="nickname" name="nickname" placeholder="Например: Искорка" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="neurumeow@gmail.com" required>
+          </div>
+
+          <div class="field">
+            <label for="password">Пароль для кабинета</label>
+            <input type="password" id="password" name="password" placeholder="Минимум 8 символов" required>
+          </div>
+
+          <div class="field">
+            <label for="books-count">Сколько книг прочитано за лето?</label>
+            <input type="number" id="books-count" name="booksCount" min="0" max="500" placeholder="14" required>
+          </div>
+
+          <div class="field">
+            <label for="birth-date">Дата рождения</label>
+            <input type="date" id="birth-date" name="birthDate" required>
+          </div>
+
+          <div class="field">
+            <label for="genre">Любимый книжный жанр</label>
+            <select id="genre" name="genre" required>
+              <option value="">Выберите жанр...</option>
+              <option value="fantasy">Фэнтези и магия дружбы</option>
+              <option value="detective">Загадки и детективы</option>
+              <option value="fairytale">Сказки Эквестрии</option>
+              <option value="scifi">Научная фантастика</option>
+              <option value="poetry">Поэзия и заметки</option>
+            </select>
+          </div>
+
+          <fieldset class="choice-group">
+            <legend>Удобный формат встреч</legend>
+            <label class="choice-item">
+              <input type="radio" name="format" value="castle" checked>
+              <span>В библиотеке Замка Дружбы</span>
+            </label>
+            <label class="choice-item">
+              <input type="radio" name="format" value="online">
+              <span>Вечерний онлайн-созвон</span>
+            </label>
+            <label class="choice-item">
+              <input type="radio" name="format" value="garden">
+              <span>Пикник с книгами в саду</span>
+            </label>
+          </fieldset>
+
+          <div class="field">
+            <label for="about">Немного о себе и любимая книга</label>
+            <textarea id="about" name="about" placeholder="Расскажите, какие истории вдохновляют вас больше всего..."></textarea>
+          </div>
+
+          <fieldset class="choice-group">
+            <legend>Согласия и уведомления</legend>
+            <label class="choice-item">
+              <input type="checkbox" name="newsletter" value="yes" checked>
+              <span>Получать анонсы новых книг на почту</span>
+            </label>
+            <label class="choice-item">
+              <input type="checkbox" name="consent" value="yes" required>
+              <span>Согласна с правилами клуба и обработкой данных</span>
+            </label>
+          </fieldset>
+
+          <div class="btn-group">
+            <button type="submit" class="btn btn-primary">Отправить анкету</button>
+            <button type="reset" class="btn btn-secondary">Сбросить</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <img src="assets/logo.svg" alt="Логотип Замка Дружбы">
+          <span>Замок Дружбы</span>
+        </div>
+        <nav class="footer-nav" aria-label="Навигация в подвале">
+          <a href="index.html">Главная</a>
+          <a href="form.html">Анкета</a>
+          <a href="profile.html">Профиль</a>
+        </nav>
+      </div>
+      <div class="footer-contacts">
+        <span>Почта: <a href="mailto:castle-books@equestria.org">castle-books@equestria.org</a></span>
+        <span>Адрес: Понивилль, Замок Дружбы, читальный зал №3</span>
+        <span>© 2026 Книжный клуб «Замок Дружбы»</span>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
