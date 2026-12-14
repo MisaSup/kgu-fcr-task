@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Анкета вступления — Замок Дружбы</title>
+  <title>Анкета кандидата — Ночная Стража</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
   <link rel="stylesheet" href="css/styles.css">
 </head>
@@ -11,10 +11,10 @@
   <div class="app-shell">
     <header class="site-header">
       <a href="index.html" class="brand">
-        <img src="assets/logo.svg" alt="Логотип клуба Замок Дружбы">
+        <img src="assets/logo.svg" alt="Эмблема Ночной Стражи">
         <div class="brand-text">
-          <span class="brand-title">Замок Дружбы</span>
-          <span class="brand-sub">Книжный клуб Понивилля</span>
+          <span class="brand-title">Ночная Стража</span>
+          <span class="brand-sub">Кантерлот · Подразделение Луны</span>
         </div>
       </a>
       <nav class="main-nav" aria-label="Основная навигация">
@@ -26,9 +26,9 @@
 
     <main class="main-content">
       <section class="card">
-        <span class="badge">📝 Заявка в клуб</span>
-        <h1>Анкета читательницы</h1>
-        <p>Заполните поля ниже, чтобы получить читательский билет Замка Дружбы.</p>
+        <span class="badge">✦ Допуск №04</span>
+        <h1>Анкета в Ночную Стражу</h1>
+        <p>Заполните данные для оформления ночного пропуска и распределения в отряд.</p>
 
         <form class="club-form" action="profile.html" method="get">
           <div class="field">
@@ -37,23 +37,23 @@
           </div>
 
           <div class="field">
-            <label for="nickname">Прозвище в клубе</label>
-            <input type="text" id="nickname" name="nickname" placeholder="Например: Искорка" required>
+            <label for="callsign">Позывной</label>
+            <input type="text" id="callsign" name="callsign" placeholder="Например: Moonshade" required>
           </div>
 
           <div class="field">
-            <label for="email">Email</label>
+            <label for="email">Email для связи</label>
             <input type="email" id="email" name="email" placeholder="neurumeow@gmail.com" required>
           </div>
 
           <div class="field">
-            <label for="password">Пароль для кабинета</label>
+            <label for="password">Пароль допуска</label>
             <input type="password" id="password" name="password" placeholder="Минимум 8 символов" required>
           </div>
 
           <div class="field">
-            <label for="books-count">Сколько книг прочитано за лето?</label>
-            <input type="number" id="books-count" name="booksCount" min="0" max="500" placeholder="14" required>
+            <label for="shifts-count">Количество ночных дежурств за месяц</label>
+            <input type="number" id="shifts-count" name="shiftsCount" min="1" max="31" placeholder="12" required>
           </div>
 
           <div class="field">
@@ -62,47 +62,46 @@
           </div>
 
           <div class="field">
-            <label for="genre">Любимый книжный жанр</label>
-            <select id="genre" name="genre" required>
-              <option value="">Выберите жанр...</option>
-              <option value="fantasy">Фэнтези и магия дружбы</option>
-              <option value="detective">Загадки и детективы</option>
-              <option value="fairytale">Сказки Эквестрии</option>
-              <option value="scifi">Научная фантастика</option>
-              <option value="poetry">Поэзия и заметки</option>
+            <label for="squad">Специализация отряда</label>
+            <select id="squad" name="squad" required>
+              <option value="">Выберите отряд...</option>
+              <option value="dream-watch">Патруль мира снов</option>
+              <option value="sky-patrol">Воздушный ночной дозор</option>
+              <option value="astro-recon">Астро-разведка</option>
+              <option value="tower-guard">Охрана Лунной башни</option>
             </select>
           </div>
 
           <fieldset class="choice-group">
-            <legend>Удобный формат встреч</legend>
+            <legend>Удобная смена</legend>
             <label class="choice-item">
-              <input type="radio" name="format" value="castle" checked>
-              <span>В библиотеке Замка Дружбы</span>
+              <input type="radio" name="shift" value="early" checked>
+              <span>Первая стража (22:00 – 02:00)</span>
             </label>
             <label class="choice-item">
-              <input type="radio" name="format" value="online">
-              <span>Вечерний онлайн-созвон</span>
+              <input type="radio" name="shift" value="late">
+              <span>Предрассветная (02:00 – 06:00)</span>
             </label>
             <label class="choice-item">
-              <input type="radio" name="format" value="garden">
-              <span>Пикник с книгами в саду</span>
+              <input type="radio" name="shift" value="full">
+              <span>Полный ночной дозор</span>
             </label>
           </fieldset>
 
           <div class="field">
-            <label for="about">Немного о себе и любимая книга</label>
-            <textarea id="about" name="about" placeholder="Расскажите, какие истории вдохновляют вас больше всего..."></textarea>
+            <label for="about">О себе и сильные стороны</label>
+            <textarea id="about" name="about" placeholder="Навыки навигации по звёздам, выносливость, опыт ночных смен..."></textarea>
           </div>
 
           <fieldset class="choice-group">
-            <legend>Согласия и уведомления</legend>
+            <legend>Подтверждение допуска</legend>
             <label class="choice-item">
-              <input type="checkbox" name="newsletter" value="yes" checked>
-              <span>Получать анонсы новых книг на почту</span>
+              <input type="checkbox" name="alerts" value="yes" checked>
+              <span>Получать экстренные сигналы Лунной башни</span>
             </label>
             <label class="choice-item">
               <input type="checkbox" name="consent" value="yes" required>
-              <span>Согласна с правилами клуба и обработкой данных</span>
+              <span>Принимаю устав Ночной Стражи и обработку данных</span>
             </label>
           </fieldset>
 
@@ -117,8 +116,8 @@
     <footer class="site-footer">
       <div class="footer-top">
         <div class="footer-brand">
-          <img src="assets/logo.svg" alt="Логотип Замка Дружбы">
-          <span>Замок Дружбы</span>
+          <img src="assets/logo.svg" alt="Логотип Ночной Стражи">
+          <span>Ночная Стража</span>
         </div>
         <nav class="footer-nav" aria-label="Навигация в подвале">
           <a href="index.html">Главная</a>
@@ -127,9 +126,9 @@
         </nav>
       </div>
       <div class="footer-contacts">
-        <span>Почта: <a href="mailto:castle-books@equestria.org">castle-books@equestria.org</a></span>
-        <span>Адрес: Понивилль, Замок Дружбы, читальный зал №3</span>
-        <span>© 2026 Книжный клуб «Замок Дружбы»</span>
+        <span>Связь: <a href="mailto:guard@canterlot-night.org">guard@canterlot-night.org</a></span>
+        <span>Штаб: Кантерлот, Лунная башня, пост №7</span>
+        <span>© 2026 Королевская Ночная Стража</span>
       </div>
     </footer>
   </div>

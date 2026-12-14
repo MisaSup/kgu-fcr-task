@@ -1,15 +1,17 @@
 :root {
-  --outer-bg: #ebe4f8;
-  --bg: #faf8ff;
-  --surface: #ffffff;
-  --soft: #f3ecff;
-  --primary: #7c3aed;
-  --primary-dark: #5b21b6;
-  --accent: #e63d86;
-  --text: #231942;
-  --muted: #685b82;
-  --border: #e2d7f5;
-  --shadow: 0 10px 26px rgba(91, 33, 182, 0.1);
+  color-scheme: dark;
+  --outer-bg: #070913;
+  --bg: #0d1124;
+  --surface: #141a35;
+  --soft: #1b2347;
+  --primary: #7c8cff;
+  --primary-dark: #4f46e5;
+  --accent: #38bdf8;
+  --silver: #c4b5fd;
+  --text: #eef2ff;
+  --muted: #94a3c4;
+  --border: #28335e;
+  --shadow: 0 14px 32px rgba(4, 6, 18, 0.55);
 }
 
 * {
@@ -32,7 +34,9 @@ body {
   background: var(--bg);
   display: flex;
   flex-direction: column;
-  box-shadow: 0 0 40px rgba(35, 25, 66, 0.12);
+  border-left: 1px solid var(--border);
+  border-right: 1px solid var(--border);
+  box-shadow: 0 0 48px rgba(79, 70, 229, 0.16);
 }
 
 /* Header & Navigation */
@@ -40,8 +44,8 @@ body {
   position: sticky;
   top: 0;
   z-index: 10;
-  background: rgba(255, 255, 255, 0.94);
-  backdrop-filter: blur(8px);
+  background: rgba(13, 17, 36, 0.92);
+  backdrop-filter: blur(10px);
   border-bottom: 1px solid var(--border);
   padding: 12px 16px;
 }
@@ -70,6 +74,7 @@ body {
 .brand-title {
   font-size: 16px;
   font-weight: 700;
+  letter-spacing: 0.02em;
   line-height: 1.2;
 }
 
@@ -94,17 +99,19 @@ body {
   font-weight: 600;
   color: var(--muted);
   background: var(--soft);
-  transition: background-color 0.2s ease, color 0.2s ease;
+  border: 1px solid transparent;
+  transition: background-color 0.2s ease, color 0.2s ease, border-color 0.2s ease;
 }
 
 .nav-link:hover {
-  color: var(--primary-dark);
-  background: #e9ddff;
+  color: var(--text);
+  border-color: var(--primary);
 }
 
 .nav-link.active {
   color: #ffffff;
-  background: linear-gradient(135deg, var(--primary), var(--accent));
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
+  border-color: rgba(196, 181, 253, 0.35);
 }
 
 /* Main Content */
@@ -129,6 +136,7 @@ body {
   width: 100%;
   height: auto;
   border-radius: 14px;
+  border: 1px solid var(--border);
   margin-bottom: 14px;
 }
 
@@ -138,8 +146,9 @@ body {
   border-radius: 999px;
   font-size: 12px;
   font-weight: 600;
-  color: var(--primary-dark);
+  color: var(--silver);
   background: var(--soft);
+  border: 1px solid var(--border);
   margin-bottom: 8px;
 }
 
@@ -187,8 +196,8 @@ p:last-child {
 }
 
 .feature-icon {
-  font-size: 18px;
-  line-height: 1.2;
+  font-size: 17px;
+  line-height: 1.25;
 }
 
 .feature-item strong {
@@ -231,11 +240,11 @@ p:last-child {
 
 .btn-primary {
   color: #ffffff;
-  background: linear-gradient(135deg, var(--primary), var(--accent));
+  background: linear-gradient(135deg, var(--primary-dark), var(--primary));
 }
 
 .btn-secondary {
-  color: var(--primary-dark);
+  color: var(--text);
   background: var(--soft);
   border: 1px solid var(--border);
 }
@@ -257,11 +266,10 @@ p:last-child {
   gap: 6px;
 }
 
-.field label,
-.fieldset-title {
+.field label {
   font-size: 13px;
   font-weight: 600;
-  color: var(--text);
+  color: var(--silver);
 }
 
 .field input[type="text"],
@@ -283,11 +291,16 @@ p:last-child {
   transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
+.field input::placeholder,
+.field textarea::placeholder {
+  color: #647399;
+}
+
 .field input:focus,
 .field select:focus,
 .field textarea:focus {
   border-color: var(--primary);
-  background: var(--surface);
+  background: var(--soft);
 }
 
 .field textarea {
@@ -310,7 +323,7 @@ p:last-child {
   padding: 0 6px;
   font-size: 13px;
   font-weight: 600;
-  color: var(--text);
+  color: var(--silver);
 }
 
 .choice-item {
@@ -323,7 +336,7 @@ p:last-child {
 }
 
 .choice-item input {
-  accent-color: var(--accent);
+  accent-color: var(--primary);
   width: 17px;
   height: 17px;
   flex-shrink: 0;
@@ -340,7 +353,6 @@ p:last-child {
   width: 78px;
   height: 78px;
   border-radius: 50%;
-  border: 3px solid var(--soft);
   flex-shrink: 0;
 }
 
@@ -427,11 +439,12 @@ p:last-child {
 .footer-nav a {
   font-size: 12px;
   font-weight: 600;
-  color: var(--primary);
+  color: var(--silver);
   text-decoration: none;
 }
 
 .footer-nav a:hover {
+  color: var(--accent);
   text-decoration: underline;
 }
 
@@ -446,6 +459,6 @@ p:last-child {
 }
 
 .footer-contacts a {
-  color: var(--primary-dark);
+  color: var(--primary);
   text-decoration: none;
 }
