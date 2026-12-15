@@ -1,0 +1,100 @@
+/* src/widgets/IpViewer/IpViewer.css */
+.ip-viewer {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+.ip-viewer__result {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 16px;
+  border-radius: 16px;
+  background: var(--card);
+  text-align: center;
+  font-size: 1.25rem;
+  font-variant-numeric: tabular-nums;
+}
+.ip-viewer__result_error {
+  color: var(--accent);
+}
+.ip-viewer__button {
+  width: 100%;
+  min-height: 56px;
+  border: none;
+  border-radius: 16px;
+  background: var(--accent);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+.ip-viewer__button:active {
+  transform: scale(0.98);
+}
+
+/* src/shared/ui/Spinner/Spinner.css */
+.spinner {
+  display: inline-block;
+  width: 40px;
+  height: 40px;
+}
+.spinner__circle {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 4px solid rgba(248, 250, 252, 0.2);
+  border-top-color: var(--accent);
+  border-radius: 50%;
+  animation: spinner-rotate 0.8s linear infinite;
+}
+@keyframes spinner-rotate {
+  to {
+    transform: rotate(360deg);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .spinner__circle {
+    animation-duration: 1.6s;
+  }
+}
+
+/* public/styles.css */
+:root {
+  --bg: #0f172a;
+  --card: #1e293b;
+  --accent: #f97316;
+  --text: #f8fafc;
+}
+* {
+  box-sizing: border-box;
+}
+body {
+  margin: 0;
+  min-height: 100dvh;
+  background: var(--bg);
+  color: var(--text);
+  font-family:
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+}
+#app {
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+}
+.app {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding: 16px;
+}
+.app__title {
+  margin: 0;
+  font-size: 1.25rem;
+  text-align: center;
+}
