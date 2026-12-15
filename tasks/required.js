@@ -8,7 +8,9 @@
 */
 
 export const helloWorld = () => {
-
+    const message = 'Hello, World!';
+    console.log(message);
+    return message;
 }
 
 /*
@@ -17,7 +19,7 @@ export const helloWorld = () => {
 */
 
 export const getString = (str) => {
-
+    return typeof str === 'string' ? str : undefined;
 }
 
 /*
@@ -30,23 +32,24 @@ export const getString = (str) => {
 */
 
 export const getLength = (arr) => {
-
+    return arr.length;
 }
 
 export const getFirst = (arr) => {
-
+    return arr[0];
 }
 
 export const getLast = (arr) => {
-
+    return arr[arr.length - 1];
 }
 
 export const pushElement = (arr, elem) => {
-
+    arr.push(elem);
+    return arr;
 }
 
 export const popElement = (arr) => {
-
+    return arr.pop();
 }
 
 /*
@@ -65,7 +68,8 @@ export const popElement = (arr) => {
 */
 
 export const getAnimalDescription = (obj) => {
-
+    const { animal, legs, color } = obj;
+    return `The ${color} ${animal} has ${legs} legs`;
 }
 
 /*
@@ -73,11 +77,11 @@ export const getAnimalDescription = (obj) => {
 */
 
 export const getObjKeys = (obj) => {
-
+    return Object.keys(obj);
 }
 
 export const getObjValues = (obj) => {
-
+    return Object.values(obj);
 }
 
 /*
@@ -88,7 +92,7 @@ export const getObjValues = (obj) => {
 */
 
 export const patchObj = (obj, updates) => {
-
+    return { ...obj, ...updates };
 }
 
 /*
@@ -98,7 +102,7 @@ export const patchObj = (obj, updates) => {
 */
 
 export const deleteItem = (arr, item) => {
-
+    return arr.filter((element) => element !== item);
 }
 
 /*
@@ -106,7 +110,7 @@ export const deleteItem = (arr, item) => {
 */
 
 export const multiplyByTwo = (arr) => {
-
+    return arr.map((number) => number * 2);
 }
 
 /*
@@ -121,7 +125,20 @@ export const multiplyByTwo = (arr) => {
 */
 
 export const getAssessments = (arr) => {
+    return arr.reduce((assessments, completed) => {
+        let grade = 2;
 
+        if (completed === 10) {
+            grade = 5;
+        } else if (completed >= 8) {
+            grade = 4;
+        } else if (completed >= 5) {
+            grade = 3;
+        }
+
+        assessments[grade] = (assessments[grade] ?? 0) + 1;
+        return assessments;
+    }, {});
 }
 
 /*
@@ -132,11 +149,11 @@ export const getAssessments = (arr) => {
 */
 
 export const hasBoolean = (arr) => {
-
+    return arr.some((element) => typeof element === 'boolean');
 }
 
 export const isStringArray = (arr) => {
-
+    return arr.length > 0 && arr.every((element) => typeof element === 'string');
 }
 
 /*
@@ -149,8 +166,18 @@ export const isStringArray = (arr) => {
 */
 
 export const return2007 = (str) => {
+    const result = str
+        .split('')
+        .reduce((acc, char, index) => {
+            let letter = char;
 
+            if (char === 'В') letter = 'Ф';
+            if (char === 'в') letter = 'ф';
+
+            return acc + (index % 2 === 0 ? letter.toUpperCase() : letter.toLowerCase());
+        }, '');
+
+    return `${result}:*`;
 }
-
 
 
