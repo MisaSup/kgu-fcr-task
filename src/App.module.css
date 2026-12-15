@@ -1,6 +1,3 @@
-@import "../src/widgets/IpViewer/IpViewer.css";
-@import "../src/shared/ui/Spinner/Spinner.css";
-
 :root {
   --bg: #0f172a;
   --card: #1e293b;
@@ -8,11 +5,11 @@
   --text: #f8fafc;
 }
 
-* {
+:global(*) {
   box-sizing: border-box;
 }
 
-body {
+:global(body) {
   margin: 0;
   min-height: 100dvh;
   background: var(--bg);
@@ -20,7 +17,7 @@ body {
   font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
 }
 
-#app {
+:global(#app) {
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
@@ -34,7 +31,7 @@ body {
   padding: 16px;
 }
 
-.app__title {
+.title {
   margin: 0;
   font-size: 1.25rem;
   text-align: center;
