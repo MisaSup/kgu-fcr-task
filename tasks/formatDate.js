@@ -20,6 +20,16 @@
     - замену удобно делать через String.prototype.replace()
 */
 
-export const formatDate = (date, formatString) => {
+const pad = (value) => String(value).padStart(2, '0');
 
-}
+export const formatDate = (date, formatString) => {
+    const values = {
+        YYYY: String(date.getFullYear()),
+        MM: pad(date.getMonth() + 1),
+        DD: pad(date.getDate()),
+        HH: pad(date.getHours()),
+        mm: pad(date.getMinutes()),
+    };
+
+    return formatString.replace(/YYYY|MM|DD|HH|mm/g, (marker) => values[marker]);
+};
