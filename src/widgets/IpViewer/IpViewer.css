@@ -36,3 +36,8 @@
 .ip-viewer__button:active {
   transform: scale(0.98);
 }
+
+.ip-viewer__button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
