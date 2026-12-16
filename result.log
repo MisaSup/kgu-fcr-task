@@ -1,0 +1,122 @@
+TAP version 13
+# (node:48000) ExperimentalWarning: The MockTimers API is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: getCountdown: full breakdown
+ok 1 - getCountdown: full breakdown
+  ---
+  duration_ms: 2.86
+  type: 'test'
+  ...
+# Subtest: getCountdown: single units
+ok 2 - getCountdown: single units
+  ---
+  duration_ms: 0.3256
+  type: 'test'
+  ...
+# Subtest: getCountdown: floors partial units
+ok 3 - getCountdown: floors partial units
+  ---
+  duration_ms: 0.1987
+  type: 'test'
+  ...
+# Subtest: getCountdown: hours do not exceed 23
+ok 4 - getCountdown: hours do not exceed 23
+  ---
+  duration_ms: 0.2809
+  type: 'test'
+  ...
+# Subtest: getCountdown: past date returns zeros
+ok 5 - getCountdown: past date returns zeros
+  ---
+  duration_ms: 0.3672
+  type: 'test'
+  ...
+# Subtest: formatDate: full pattern
+ok 6 - formatDate: full pattern
+  ---
+  duration_ms: 2.7548
+  type: 'test'
+  ...
+# Subtest: formatDate: pads single digit values
+ok 7 - formatDate: pads single digit values
+  ---
+  duration_ms: 0.2556
+  type: 'test'
+  ...
+# Subtest: formatDate: month is zero-based in Date
+ok 8 - formatDate: month is zero-based in Date
+  ---
+  duration_ms: 0.1714
+  type: 'test'
+  ...
+# Subtest: formatDate: individual markers
+ok 9 - formatDate: individual markers
+  ---
+  duration_ms: 0.2828
+  type: 'test'
+  ...
+# Subtest: formatDate: replaces every occurrence
+ok 10 - formatDate: replaces every occurrence
+  ---
+  duration_ms: 0.1646
+  type: 'test'
+  ...
+# Subtest: formatDate: leaves unknown text untouched
+ok 11 - formatDate: leaves unknown text untouched
+  ---
+  duration_ms: 0.1291
+  type: 'test'
+  ...
+# (node:48992) ExperimentalWarning: The MockTimers API is an experimental feature and might change at any time
+# (Use `node --trace-warnings ...` to show where the warning was created)
+# Subtest: formatTimeAgo: just now
+ok 12 - formatTimeAgo: just now
+  ---
+  duration_ms: 1.8889
+  type: 'test'
+  ...
+# Subtest: formatTimeAgo: minutes ago
+ok 13 - formatTimeAgo: minutes ago
+  ---
+  duration_ms: 0.263
+  type: 'test'
+  ...
+# Subtest: formatTimeAgo: hours ago
+ok 14 - formatTimeAgo: hours ago
+  ---
+  duration_ms: 0.2005
+  type: 'test'
+  ...
+# Subtest: formatTimeAgo: yesterday
+ok 15 - formatTimeAgo: yesterday
+  ---
+  duration_ms: 0.1996
+  type: 'test'
+  ...
+# Subtest: formatTimeAgo: days ago
+ok 16 - formatTimeAgo: days ago
+  ---
+  duration_ms: 0.2975
+  type: 'test'
+  ...
+# Subtest: formatTimeAgo: older than 7 days uses DD.MM.YYYY
+ok 17 - formatTimeAgo: older than 7 days uses DD.MM.YYYY
+  ---
+  duration_ms: 1.1753
+  type: 'test'
+  ...
+# Subtest: formatTimeAgo: accepts a timestamp
+ok 18 - formatTimeAgo: accepts a timestamp
+  ---
+  duration_ms: 0.464
+  type: 'test'
+  ...
+1..18
+# tests 18
+# suites 0
+# pass 18
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 143.4378
