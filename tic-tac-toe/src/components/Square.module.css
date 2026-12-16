@@ -1,0 +1,25 @@
+.square {
+  width: 100%;
+  height: 100%;
+  background: #ffffff;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  color: #212529;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  transition: background-color 0.15s ease;
+}
+
+.square:hover:not(:disabled) {
+  background-color: #f1f3f5;
+}
+
+.square:disabled {
+  cursor: default;
+}
