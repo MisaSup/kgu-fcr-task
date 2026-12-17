@@ -1,0 +1,12 @@
+.square {
+  width: 100%;
+  height: 100%;
+  display: grid;
+  place-items: center;
+  font: 700 clamp(2rem, 12vw, 4rem)/1 system-ui;
+  color: var(--mantine-color-indigo-8);
+  background: var(--mantine-color-indigo-0);
+  border-radius: 12px;
+}
+.square[data-mark="O"] { color: var(--mantine-color-teal-8); }
+.square:empty:hover { background: var(--mantine-color-indigo-1); }
