@@ -1,0 +1,12 @@
+.game {
+  max-width: 430px;
+  margin: 3vh auto;
+  padding: 16px;
+  overflow-wrap: anywhere;
+}
+.score {
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+  align-items: center;
+  gap: 12px;
+}
