@@ -1,0 +1,16 @@
+{
+  "name": "my-ip",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Приложение «Мой IP»: асинхронная загрузка данных из публичного API",
+  "scripts": {
+    "build": "esbuild src/index.ts --bundle --outfile=dist/index.js --format=esm",
+    "dev": "esbuild src/index.ts --bundle --outfile=dist/index.js --format=esm --watch",
+    "typecheck": "tsc --noEmit"
+  },
+  "devDependencies": {
+    "esbuild": "^0.28.2",
+    "typescript": "^5.9.3"
+  }
+}
