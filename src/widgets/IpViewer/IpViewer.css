@@ -1,0 +1,23 @@
+button {
+  width: 100%;
+  padding: .85rem;
+  font: inherit;
+  font-weight: 600;
+  color: white;
+  background: #006857;
+  border: none;
+  border-radius: .6rem;
+  cursor: pointer;
+}
+button:disabled { opacity: .65; cursor: wait; }
+.result {
+  display: grid;
+  place-items: center;
+  min-height: 5rem;
+  margin: 1rem 0;
+  padding: .5rem;
+  background: #edf4f2;
+  text-align: center;
+  overflow-wrap: anywhere;
+}
+.error { color: #a52b19; }
