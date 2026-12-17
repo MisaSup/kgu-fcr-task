@@ -8,7 +8,9 @@
 */
 
 export const helloWorld = () => {
-
+    const text = 'Hello, World!';
+    console.log(text);
+    return text;
 }
 
 /*
@@ -17,7 +19,7 @@ export const helloWorld = () => {
 */
 
 export const getString = (str) => {
-
+    return str;
 }
 
 /*
@@ -30,23 +32,24 @@ export const getString = (str) => {
 */
 
 export const getLength = (arr) => {
-
+    return arr.length;
 }
 
 export const getFirst = (arr) => {
-
+    return arr[0];
 }
 
 export const getLast = (arr) => {
-
+    return arr[arr.length - 1];
 }
 
 export const pushElement = (arr, elem) => {
-
+    arr.push(elem);
+    return arr;
 }
 
 export const popElement = (arr) => {
-
+    return arr.pop();
 }
 
 /*
@@ -65,7 +68,8 @@ export const popElement = (arr) => {
 */
 
 export const getAnimalDescription = (obj) => {
-
+    const { animal, legs, color } = obj;
+    return `The ${color} ${animal} has ${legs} legs`;
 }
 
 /*
@@ -73,11 +77,11 @@ export const getAnimalDescription = (obj) => {
 */
 
 export const getObjKeys = (obj) => {
-
+    return Object.keys(obj);
 }
 
 export const getObjValues = (obj) => {
-
+    return Object.values(obj);
 }
 
 /*
@@ -88,7 +92,7 @@ export const getObjValues = (obj) => {
 */
 
 export const patchObj = (obj, updates) => {
-
+    return { ...obj, ...updates };
 }
 
 /*
@@ -98,7 +102,12 @@ export const patchObj = (obj, updates) => {
 */
 
 export const deleteItem = (arr, item) => {
-
+    const result = [...arr];
+    const index = result.indexOf(item);
+    if (index !== -1) {
+        result.splice(index, 1);
+    }
+    return result;
 }
 
 /*
@@ -106,7 +115,7 @@ export const deleteItem = (arr, item) => {
 */
 
 export const multiplyByTwo = (arr) => {
-
+    return arr.map((num) => num * 2);
 }
 
 /*
@@ -121,7 +130,21 @@ export const multiplyByTwo = (arr) => {
 */
 
 export const getAssessments = (arr) => {
+    const counts = { 5: 0, 4: 0, 3: 0, 2: 0 };
 
+    for (const tasks of arr) {
+        if (tasks === 10) {
+            counts[5] += 1;
+        } else if (tasks >= 8) {
+            counts[4] += 1;
+        } else if (tasks >= 5) {
+            counts[3] += 1;
+        } else {
+            counts[2] += 1;
+        }
+    }
+
+    return counts;
 }
 
 /*
@@ -132,11 +155,14 @@ export const getAssessments = (arr) => {
 */
 
 export const hasBoolean = (arr) => {
-
+    return arr.some((item) => typeof item === 'boolean');
 }
 
 export const isStringArray = (arr) => {
-
+    if (arr.length === 0) {
+        return false;
+    }
+    return arr.every((item) => typeof item === 'string');
 }
 
 /*
@@ -149,7 +175,21 @@ export const isStringArray = (arr) => {
 */
 
 export const return2007 = (str) => {
+    const result = str.split('').reduce((acc, char, index) => {
+        let next = char;
+        if (next === 'в' || next === 'В') {
+            next = 'ф';
+        }
+        if (index % 2 === 0) {
+            next = next.toUpperCase();
+        } else {
+            next = next.toLowerCase();
+        }
+        acc.push(next);
+        return acc;
+    }, []);
 
+    return result.join('') + ':*';
 }
 
 
