@@ -1,0 +1,25 @@
+.game {
+  width: min(calc(100% - 2rem), 52rem);
+  margin: clamp(1rem, 5vw, 4rem) auto;
+  padding: clamp(1rem, 4vw, 2rem);
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 0.75rem 2rem #243d5314;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: minmax(0, 20rem) minmax(0, 1fr);
+  gap: clamp(1rem, 5vw, 3rem);
+}
+
+.history {
+  display: grid;
+  gap: 0.35rem;
+  margin: 0;
+  padding-inline-start: 1.5rem;
+}
+
+@media (max-width: 36rem) {
+  .layout { grid-template-columns: 1fr; }
+}
