@@ -1,0 +1,24 @@
+.square {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  background: #fff;
+  border: 1px solid #999;
+  color: #111;
+  font-size: 32px;
+  font-weight: bold;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.square:hover {
+  background: #f5f5f5;
+}
+
+.square:focus-visible {
+  outline: 2px solid #228be6;
+  outline-offset: -2px;
+}

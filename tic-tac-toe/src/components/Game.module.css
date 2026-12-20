@@ -1,0 +1,24 @@
+.game {
+  max-width: 640px;
+}
+
+.layout {
+  align-items: flex-start;
+}
+
+.info {
+  min-width: 220px;
+  flex: 1;
+}
+
+.historyList {
+  margin: 0;
+  padding-left: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.status {
+  min-height: 24px;
+}
