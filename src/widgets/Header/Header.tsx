@@ -3,7 +3,7 @@ import type { FC } from 'react';
 const Header: FC = () => {
     return (
         <header className="site-header">
-            <a className="brand" href="/" aria-label="Pit Lane — на главную">
+            <a className="brand" href="./index.html" aria-label="Pit Lane — на главную">
                 <img
                     className="brand__logo"
                     src="http://172.30.82.99:8000/assets/logo.svg"

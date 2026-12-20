@@ -11,8 +11,8 @@ const Footer: FC = () => {
                 />
             </div>
             <nav className="site-footer__nav" aria-label="Навигация в подвале">
-                <a href="/">Главная</a>
-                <a href="/public/profile">Профиль</a>
+                <a href="./index.html">Главная</a>
+                <a href="./public/profile.html">Профиль</a>
             </nav>
             <div className="site-footer__contacts">
                 <span>Связь с клубом:</span>

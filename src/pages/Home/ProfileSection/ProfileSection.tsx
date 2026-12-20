@@ -17,7 +17,7 @@ const ProfileSection: FC = () => {
                     гонкам.
                 </p>
                 <div className="btn-row">
-                    <a className="btn btn--ghost" href="/public/profile">
+                    <a className="btn btn--ghost" href="./public/profile.html">
                         Мой профиль
                     </a>
                 </div>
