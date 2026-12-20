@@ -1,0 +1,11 @@
+.square {
+  background: white;
+  border: none;
+  color: #2146ba;
+  font: bold 42px system-ui;
+  cursor: pointer;
+  aspect-ratio: 1;
+}
+.square:hover {
+  background: #edf4ff;
+}
