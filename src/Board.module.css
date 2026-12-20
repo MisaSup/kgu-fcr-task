@@ -1,0 +1,7 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  background: #abbbd9;
+  gap: 3px;
+  width: min(78vw, 300px);
+}

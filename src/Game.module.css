@@ -1,0 +1,18 @@
+.game {
+  margin: 4vh auto;
+  width: min(92vw, 480px);
+  padding: 24px;
+  border-radius: 20px;
+  background: #eff4ff;
+  color: #152859;
+  display: grid;
+  justify-items: center;
+  gap: 14px;
+  overflow-wrap: anywhere;
+}
+.history {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 6px;
+}
