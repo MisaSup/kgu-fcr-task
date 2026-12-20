@@ -1,0 +1,15 @@
+import type { SquareValue } from '../lib/types';
+import styles from './Square.module.css';
+
+interface SquareProps {
+  value: SquareValue;
+  onSquareClick: () => void;
+}
+
+export function Square({ value, onSquareClick }: SquareProps) {
+  return (
+    <button type="button" className={styles.square} onClick={onSquareClick}>
+      {value}
+    </button>
+  );
+}
