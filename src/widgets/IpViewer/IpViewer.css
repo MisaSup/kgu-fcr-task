@@ -1,0 +1,31 @@
+.panel {
+  box-sizing: border-box;
+  text-align: center;
+  background: white;
+  border-radius: 24px;
+  padding: 2rem;
+  width: min(100%, 24rem);
+  box-shadow: 0 12px 40px #214a891a;
+}
+.panel output {
+  display: block;
+  min-height: 4rem;
+  overflow-wrap: anywhere;
+  font-size: 1.2rem;
+}
+.panel button {
+  background: #185ccd;
+  color: white;
+  border: 0;
+  border-radius: 12px;
+  padding: 1rem;
+  width: 100%;
+  font: inherit;
+  cursor: pointer;
+}
+.panel button:disabled {
+  opacity: 0.6;
+}
+.panel .error {
+  color: #aa243b;
+}
