@@ -1,0 +1,13 @@
+body {
+  margin: 0;
+  background: #edf4ff;
+  font: 16px system-ui;
+  color: #12294e;
+}
+.app {
+  min-height: 100svh;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  box-sizing: border-box;
+}
