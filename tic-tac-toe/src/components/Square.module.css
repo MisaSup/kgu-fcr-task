@@ -1,0 +1,31 @@
+.square {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  padding: 0;
+  border: 1px solid #b8c0d4;
+  border-radius: 10px;
+  background: #ffffff;
+  color: #1b1f2a;
+  font: inherit;
+  font-size: 2rem;
+  font-weight: 700;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s ease;
+}
+
+.square:hover:not(:disabled) {
+  background: #f0f3fb;
+}
+
+.square:focus-visible {
+  outline: 3px solid #4f6ef7;
+  outline-offset: -3px;
+}
+
+.square:disabled {
+  cursor: default;
+}

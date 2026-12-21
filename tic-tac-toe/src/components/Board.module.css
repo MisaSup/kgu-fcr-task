@@ -1,0 +1,16 @@
+.board {
+  display: grid;
+  grid-template-columns: repeat(3, 84px);
+  grid-template-rows: repeat(3, 84px);
+  gap: 6px;
+  padding: 6px;
+  border-radius: 16px;
+  background: #dfe5f2;
+}
+
+@media (max-width: 420px) {
+  .board {
+    grid-template-columns: repeat(3, 68px);
+    grid-template-rows: repeat(3, 68px);
+  }
+}

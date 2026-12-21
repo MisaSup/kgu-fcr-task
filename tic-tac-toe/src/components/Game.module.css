@@ -1,0 +1,27 @@
+.game {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 28px 16px 40px;
+}
+
+.boardArea {
+  display: flex;
+  justify-content: center;
+}
+
+.scoreRight {
+  text-align: right;
+}
+
+.movesList {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
