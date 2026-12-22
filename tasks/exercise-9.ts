@@ -23,18 +23,24 @@ Exercise:
       - birthDate must be protected (accessible in subclasses).
 
 */
-
 export interface IPerson {
     getFullName(): string;
 }
 
 export class Person implements IPerson {
-    // TODO: add fields, constructor and getFullName()
+    constructor(
+        private firstName: string,
+        private lastName: string,
+        protected birthDate: Date
+    ) {}
+
+    getFullName(): string {
+        return `${this.firstName} ${this.lastName}`;
+    }
 }
 
 const person = new Person('Max', 'Mustermann', new Date(1990, 0, 1));
 console.log(person.getFullName());
-
 
 // @ts-expect-error firstName is private and cannot be accessed from outside
 console.log(person.firstName);
@@ -52,7 +58,6 @@ class Employee extends Person {
         return this.firstName;
     }
 }
-
 // In case you are stuck:
 // https://www.typescriptlang.org/docs/handbook/2/classes.html#implements-clauses
 // https://www.typescriptlang.org/docs/handbook/2/classes.html#member-visibility
