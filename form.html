@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Клуб «Селёдка в шляпе» — Анкета</title>
+  <link rel="icon" type="image/png" href="ezgif-frame-001.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="header">
+      <a class="brand" href="index.html">
+        <img src="ezgif-frame-001.png" alt="Логотип клуба «Селёдка в шляпе»" />
+        <span>Селёдка в шляпе</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="profile.html">Профиль</a>
+        <a class="active" href="form.html">Анкета</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero">
+        <h1>Анкета участника</h1>
+        <p>Расскажи о себе — это займёт не больше пары минут.</p>
+      </section>
+
+      <section class="panel">
+        <form class="form" action="#" method="post">
+          <div class="field">
+            <label for="name">Имя</label>
+            <input id="name" name="name" type="text" placeholder="Например, Иван" required />
+          </div>
+
+          <div class="field">
+            <label for="nickname">Прозвище в клубе</label>
+            <input id="nickname" name="nickname" type="text" placeholder="Например, Шляпный Селёд" />
+          </div>
+
+          <div class="field">
+            <label for="email">Email</label>
+            <input id="email" name="email" type="email" placeholder="you@example.com" required />
+          </div>
+
+          <div class="field">
+            <label for="password">Пароль</label>
+            <input id="password" name="password" type="password" placeholder="Минимум 8 символов" required />
+          </div>
+
+          <div class="field">
+            <label for="age">Возраст</label>
+            <input id="age" name="age" type="number" min="1" max="120" placeholder="18" />
+          </div>
+
+          <div class="field">
+            <label for="birthday">Дата рождения</label>
+            <input id="birthday" name="birthday" type="date" />
+          </div>
+
+          <div class="field">
+            <label for="fish">Любимая рыба</label>
+            <select id="fish" name="fish">
+              <option value="herring">Селёдка</option>
+              <option value="salmon">Лосось</option>
+              <option value="tuna">Тунец</option>
+              <option value="pike">Щука</option>
+            </select>
+          </div>
+
+          <fieldset>
+            <legend>Как часто носишь шляпу?</legend>
+            <div class="options">
+              <label class="option">
+                <input type="radio" name="hat" value="always" checked />
+                <span>Всегда</span>
+              </label>
+              <label class="option">
+                <input type="radio" name="hat" value="sometimes" />
+                <span>Иногда</span>
+              </label>
+              <label class="option">
+                <input type="radio" name="hat" value="never" />
+                <span>Только по праздникам</span>
+              </label>
+            </div>
+          </fieldset>
+
+          <div class="field">
+            <label for="about">Немного о себе</label>
+            <textarea id="about" name="about" placeholder="Расскажи, зачем тебе в клуб"></textarea>
+          </div>
+
+          <label class="check-row">
+            <input type="checkbox" name="consent" required />
+            <span>Согласен на обработку персональных данных и кручений</span>
+          </label>
+
+          <div class="form-actions">
+            <button class="btn btn-primary" type="submit">Отправить</button>
+            <button class="btn btn-ghost" type="reset">Сбросить</button>
+          </div>
+        </form>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="footer-brand">
+        <img src="ezgif-frame-006.png" alt="Логотип клуба в футере" />
+        <span>Селёдка в шляпе</span>
+      </div>
+      <nav class="footer-nav" aria-label="Навигация в футере">
+        <a href="index.html">Главная</a>
+        <a href="profile.html">Профиль</a>
+        <a href="form.html">Анкета</a>
+      </nav>
+      <p class="footer-contacts">
+        Почта: <a href="mailto:hello@herring-club.example">hello@herring-club.example</a><br />
+        Телефон: <a href="tel:+70000000000">+7 (000) 000-00-00</a>
+      </p>
+      <p class="footer-copy">© 2026 Клуб «Селёдка в шляпе». Все права защищены.</p>
+    </footer>
+  </div>
+</body>
+</html>
