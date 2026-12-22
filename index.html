@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Profile Card</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main>
+    <article class="card" tabindex="0" aria-label="Alex Morgan's profile. Hover or focus to flip the card.">
+      <div class="card-front">
+        <img src="avatar.svg" alt="Illustrated avatar of Alex Morgan" width="100" height="100" />
+        <h1>Alex Morgan</h1>
+        <p>Frontend Developer</p>
+      </div>
+      <div class="card-back">
+        <h2>About me</h2>
+        <p>I build accessible websites and enjoy bringing ideas to life with HTML and CSS.</p>
+        <button type="button" popovertarget="profile-details">View profile</button>
+      </div>
+    </article>
+    <div id="profile-details" popover>
+      <h2>Alex Morgan</h2>
+      <p>Skills: HTML, CSS, responsive layouts and accessible interfaces.</p>
+      <button type="button" popovertarget="profile-details" popovertargetaction="hide">Close</button>
+    </div>
+  </main>
+</body>
+</html>
