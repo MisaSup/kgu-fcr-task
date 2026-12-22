@@ -1,0 +1,1 @@
+export type Component<T = {}> = (props?: T & { children?: string }) => string;
