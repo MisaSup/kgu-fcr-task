@@ -6,7 +6,8 @@
     "lib": ["ES2023", "DOM"],
     "types": [],
     "noEmit": true,
-    "skipLibCheck": true
+    "skipLibCheck": true,
+    "strict": true
   },
   "include": ["tasks/**/*.ts"]
 }
