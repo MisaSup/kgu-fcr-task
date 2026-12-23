@@ -1,0 +1,15 @@
+.container {
+  max-width: 560px;
+  margin: 0 auto;
+}
+
+.boardArea {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  align-items: flex-start;
+}
+
+.history {
+  min-width: 180px;
+}
