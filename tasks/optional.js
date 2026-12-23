@@ -8,8 +8,8 @@
 */
 
 export const factorial = (n) => {
-
-}
+    return n <= 1 ? 1 : n * factorial(n - 1);
+};
 
 /*
     task-optional-01
@@ -22,8 +22,10 @@ export const factorial = (n) => {
 */
 
 export const fibonacci = (index) => {
-
-}
+    if (index < 0) return -1;
+    if (index <= 1) return index;
+    return fibonacci(index - 1) + fibonacci(index - 2);
+};
 
 /*
     task-optional-02
@@ -33,8 +35,9 @@ export const fibonacci = (index) => {
 */
 
 export const isFalsy = (value) => {
-    
-}
+    // В тестах true означает, что значение является falsy.
+    return !value;
+};
 
 /*
     task-optional-03
@@ -46,8 +49,8 @@ export const isFalsy = (value) => {
 */
 
 export const palindrome = (str) => {
-
-}
+    return str === [...str].reverse().join('');
+};
 
 /*
     task-optional-04
@@ -65,8 +68,13 @@ export const palindrome = (str) => {
 */
 
 export const keepRepeated = (str) => {
-
-}
+    const counts = new Map();
+    for (const letter of str) {
+        const key = letter.toLowerCase();
+        counts.set(key, (counts.get(key) ?? 0) + 1);
+    }
+    return [...str].filter(letter => counts.get(letter.toLowerCase()) > 1).join('');
+};
 
 /*
     task-optional-05
@@ -84,6 +92,12 @@ export const keepRepeated = (str) => {
 */
 
 export const uniqueChars = (str) => {
-
-}
+    const seen = new Set();
+    return [...str].filter(letter => {
+        const key = letter.toLowerCase();
+        if (seen.has(key)) return false;
+        seen.add(key);
+        return true;
+    }).join('');
+};
 
