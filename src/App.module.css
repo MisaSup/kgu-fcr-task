@@ -1,0 +1,15 @@
+.app {
+  max-width: 430px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  min-height: 100vh;
+  background: var(--bg);
+  color: var(--text);
+}
+
+.app h1 {
+  font-size: 22px;
+  margin: 0 0 16px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}

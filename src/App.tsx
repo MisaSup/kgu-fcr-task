@@ -1,0 +1,11 @@
+import { IpViewer } from './widgets/IpViewer/IpViewer';
+import styles from './App.module.css';
+
+export function App() {
+  return (
+    <main className={styles.app}>
+      <h1 className="app__title">Мой IP</h1>
+      <IpViewer />
+    </main>
+  );
+}

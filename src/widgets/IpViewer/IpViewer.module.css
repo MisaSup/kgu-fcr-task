@@ -1,0 +1,15 @@
+.ipViewer {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.result {
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid var(--border);
+  background: var(--surface);
+  padding: 12px;
+}

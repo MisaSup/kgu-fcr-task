@@ -1,5 +1,5 @@
-@import "../src/widgets/IpViewer/IpViewer.css";
-@import "../src/shared/ui/Spinner/Spinner.css";
+@import "../src/widgets/IpViewer/IpViewer.module.css";
+@import "../src/shared/ui/Spinner/Spinner.module.css";
 
 :root {
   --bg: #0f172a;
