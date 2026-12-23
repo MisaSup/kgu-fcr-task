@@ -1,0 +1,6 @@
+.viewer { padding: 24px; background: #fff; border: 1px solid #d7dce6; border-radius: 16px; }
+.result { min-height: 72px; display: flex; align-items: center; overflow-wrap: anywhere; font-size: 20px; }
+.error { color: #a51d35; font-size: 16px; }
+.button { margin-top: 16px; width: 100%; padding: 12px; border: 0; border-radius: 8px; background: #3d56d4; color: #fff; font: inherit; cursor: pointer; }
+.button:disabled { opacity: 0.65; cursor: wait; }
+.button:focus-visible { outline: 3px solid #7c93ff; outline-offset: 3px; }
