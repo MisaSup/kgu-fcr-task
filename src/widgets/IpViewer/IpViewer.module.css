@@ -1,11 +1,11 @@
-.ip-viewer {
+.viewer {
   flex: 1;
   display: flex;
   flex-direction: column;
   gap: 16px;
 }
 
-.ip-viewer__result {
+.result {
   flex: 1;
   display: flex;
   align-items: center;
@@ -18,11 +18,15 @@
   font-variant-numeric: tabular-nums;
 }
 
-.ip-viewer__result_error {
+.error {
   color: var(--accent);
 }
 
-.ip-viewer__button {
+.loading {
+  color: var(--text);
+}
+
+.button {
   width: 100%;
   min-height: 56px;
   border: none;
@@ -31,8 +35,14 @@
   color: #fff;
   font-size: 1.1rem;
   font-weight: 600;
+  cursor: pointer;
 }
 
-.ip-viewer__button:active {
+.button:disabled {
+  opacity: 0.7;
+  cursor: default;
+}
+
+.button:active {
   transform: scale(0.98);
 }
