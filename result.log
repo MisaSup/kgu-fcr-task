@@ -1,0 +1,39 @@
+
+> skfu-mcr-task@1.0.0 test:required
+> node --test ./__test__/required.test.js --test-reporter=tap
+
+Hello, World!
+[32m✔ task-00 helloWorld [90m(2.3235ms)[39m[39m
+[32m✔ task-01 getString [90m(0.213ms)[39m[39m
+▶ task-02 getLength, getFirst, getLast, pushElement, popElement
+  [32m✔ getLength [90m(0.1362ms)[39m[39m
+  [32m✔ getFirst [90m(0.1286ms)[39m[39m
+  [32m✔ getLast [90m(0.1733ms)[39m[39m
+  [32m✔ pushElement [90m(0.9354ms)[39m[39m
+  [32m✔ popElement [90m(0.2168ms)[39m[39m
+[32m✔ task-02 getLength, getFirst, getLast, pushElement, popElement [90m(2.4831ms)[39m[39m
+[32m✔ task-03 getAnimalDescription [90m(0.2411ms)[39m[39m
+▶ task-04 getObjKeys, getObjValues
+  [32m✔ getObjKeys [90m(0.2366ms)[39m[39m
+  [32m✔ getObjValues [90m(0.1316ms)[39m[39m
+[32m✔ task-04 getObjKeys, getObjValues [90m(0.7786ms)[39m[39m
+[32m✔ task-05 patchObj [90m(0.2806ms)[39m[39m
+▶ task-06 deleteItem
+  [32m✔ delete non existing item [90m(0.1502ms)[39m[39m
+  [32m✔ delete existing item [90m(0.2485ms)[39m[39m
+[32m✔ task-06 deleteItem [90m(0.6668ms)[39m[39m
+[32m✔ task-07 multiplyByTwo [90m(0.1876ms)[39m[39m
+[32m✔ task-08 getAssessments [90m(1.3511ms)[39m[39m
+▶ task-09 hasBoolean, isStringArray
+  [32m✔ hasBoolean [90m(0.1716ms)[39m[39m
+  [32m✔ isStringArray [90m(0.1174ms)[39m[39m
+[32m✔ task-09 hasBoolean, isStringArray [90m(0.6377ms)[39m[39m
+[32m✔ task-10 return2007 [90m(0.1827ms)[39m[39m
+[34mℹ tests 22[39m
+[34mℹ suites 0[39m
+[34mℹ pass 22[39m
+[34mℹ fail 0[39m
+[34mℹ cancelled 0[39m
+[34mℹ skipped 0[39m
+[34mℹ todo 0[39m
+[34mℹ duration_ms 115.3936[39m
