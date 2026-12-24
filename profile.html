@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Профиль ведьмака — Путь Волка</title>
+  <meta name="description" content="Профиль участника сообщества поклонников The Witcher 3: Wild Hunt.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Путь Волка — на главную">
+      <img class="brand__logo" src="assets/logo.svg" alt="Эмблема сообщества Путь Волка">
+    </a>
+    <span class="header__badge">The Witcher 3</span>
+  </header>
+
+  <nav class="site-nav" aria-label="Основная навигация">
+    <a class="site-nav__link" href="index.html">Главная</a>
+    <a class="site-nav__link" href="profile.html" aria-current="page">Профиль</a>
+    <a class="site-nav__link" href="form.html">Анкета</a>
+  </nav>
+
+  <main class="content">
+    <section class="profile-head" aria-labelledby="profile-name">
+      <img
+        class="profile-head__avatar"
+        src="assets/avatar.svg"
+        alt="Аватар участника сообщества"
+      >
+      <div class="profile-head__info">
+        <p class="profile-head__role">Ведьмак · Школа Волка</p>
+        <h1 class="profile-head__name" id="profile-name">Геральт</h1>
+        <p class="profile-head__meta">В сообществе с 2026 года · 87 выполненных заказов</p>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="data-title">
+      <h2 class="card__title" id="data-title">Данные ведьмака</h2>
+
+      <div class="info-list">
+        <div class="info-row">
+          <span class="info-row__key">Имя</span>
+          <span class="info-row__value">Геральт</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-row__key">Прозвище</span>
+          <span class="info-row__value">Белый Волк</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-row__key">Email</span>
+          <span class="info-row__value">witcher@example.com</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-row__key">Пароль</span>
+          <span class="info-row__value">••••••••</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-row__key">Возраст</span>
+          <span class="info-row__value">35</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-row__key">Дата рождения</span>
+          <span class="info-row__value">1985-05-05</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-row__key">Школа ведьмаков</span>
+          <span class="info-row__value">Волка</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-row__key">Любимый персонаж</span>
+          <span class="info-row__value">Весемир</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-row__key">Любимый регион</span>
+          <span class="info-row__value">Каэр Морхен</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-row__key">Игровой стиль</span>
+          <span class="info-row__value">Алхимия и мечи</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-row__key">Рассылка</span>
+          <span class="info-row__value">Подписан</span>
+        </div>
+
+        <div class="info-row">
+          <span class="info-row__key">О себе</span>
+          <span class="info-row__value">
+            Путешествую по Континенту, охочусь на чудовищ и собираю ведьмачье снаряжение.
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-labelledby="security-title">
+      <h2 class="card__title" id="security-title">Смена пароля</h2>
+
+      <form class="form" action="#" method="post">
+        <div class="field">
+          <label class="field__label" for="current-password">
+            Текущий пароль
+          </label>
+          <input
+            type="password"
+            id="current-password"
+            name="current-password"
+            placeholder="Введите текущий пароль"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="new-password">
+            Новый пароль
+          </label>
+          <input
+            type="password"
+            id="new-password"
+            name="new-password"
+            minlength="6"
+            placeholder="Минимум 6 символов"
+            required
+          >
+        </div>
+
+        <div class="field">
+          <label class="field__label" for="repeat-password">
+            Повторите новый пароль
+          </label>
+          <input
+            type="password"
+            id="repeat-password"
+            name="repeat-password"
+            minlength="6"
+            placeholder="Повторите пароль"
+            required
+          >
+        </div>
+
+        <p class="field__hint">
+          После изменения пароля потребуется повторный вход в сообщество.
+        </p>
+
+        <button class="btn btn--primary btn--block" type="submit">
+          Обновить пароль
+        </button>
+      </form>
+    </section>
+
+    <a class="btn btn--ghost btn--block" href="form.html">
+      Редактировать анкету
+    </a>
+  </main>
+
+  <footer class="site-footer">
+    <div class="site-footer__top">
+      <img class="site-footer__logo" src="assets/logo.svg" alt="Эмблема сообщества Путь Волка">
+    </div>
+
+    <nav class="site-footer__nav" aria-label="Навигация в подвале">
+      <a href="index.html">Главная</a>
+      <a href="profile.html">Профиль</a>
+      <a href="form.html">Анкета</a>
+    </nav>
+
+    <div class="site-footer__contacts">
+      <span>Связь с сообществом:</span>
+      <a href="mailto:witcherclub@example.com">witcherclub@example.com</a>
+      <span>Путь Волка · Каэр Морхен</span>
+    </div>
+
+    <p class="site-footer__copy">
+      &copy; 2026 Путь Волка. Сообщество поклонников The Witcher 3.
+    </p>
+  </footer>
+</body>
+</html>

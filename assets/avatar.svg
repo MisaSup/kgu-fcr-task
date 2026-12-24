@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 240" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="240" y2="240">
+      <stop stop-color="#343638"></stop>
+      <stop offset="1" stop-color="#151719"></stop>
+    </linearGradient>
+    <linearGradient id="armor" x1="75" y1="100" x2="170" y2="220">
+      <stop stop-color="#777b7b"></stop>
+      <stop offset="1" stop-color="#292d30"></stop>
+    </linearGradient>
+  </defs>
+
+  <circle cx="120" cy="120" r="118" fill="url(#bg)"></circle>
+  <circle cx="120" cy="120" r="110" stroke="#c6a45c" stroke-width="2"></circle>
+
+  <!-- Плечи и одежда -->
+  <path d="M37 220 L48 173 L82 147 L120 160 L158 147 L192 173 L203 220 Z" fill="url(#armor)" stroke="#a9a69b" stroke-width="2"></path>
+  <path d="M82 147 L120 174 L158 147 L148 220 L92 220 Z" fill="#25292b" stroke="#c6a45c" stroke-width="1.5"></path>
+
+  <!-- Шея -->
+  <path d="M99 130 L99 158 L120 175 L141 158 L141 130 Z" fill="#b9a28d"></path>
+
+  <!-- Голова -->
+  <path d="M78 62 Q120 37 162 62 L165 105 Q158 145 120 153 Q82 145 75 105 Z" fill="#d0b9a1" stroke="#26282a" stroke-width="2"></path>
+
+  <!-- Волосы -->
+  <path d="M75 91 Q60 51 91 36 Q119 16 153 38 Q181 58 165 100
+           L155 77 L144 55 L131 77 L120 54 L105 78 L92 53 L84 88 Z" fill="#d7d8d2" stroke="#f0eee6" stroke-width="2"></path>
+
+  <!-- Глаза -->
+  <path d="M88 101 L108 97 M132 97 L152 101" stroke="#292b2d" stroke-width="4" stroke-linecap="round"></path>
+  <path d="M94 108 L107 107 M133 107 L146 108" stroke="#c6a45c" stroke-width="3" stroke-linecap="round"></path>
+
+  <!-- Нос и рот -->
+  <path d="M120 108 L115 125 L123 127" stroke="#8c7668" stroke-width="2" stroke-linecap="round"></path>
+  <path d="M108 137 Q120 141 132 137" stroke="#6d5149" stroke-width="2" stroke-linecap="round"></path>
+
+  <!-- Шрам -->
+  <path d="M142 83 L130 111 L138 117" stroke="#8f7770" stroke-width="2.5" stroke-linecap="round"></path>
+
+  <!-- Медальон -->
+  <path d="M120 175 L132 188 L120 207 L108 188 Z" fill="#c6a45c" stroke="#e4e0d4" stroke-width="1.5"></path>
+  <path d="M120 182 L126 188 L120 198 L114 188 Z" stroke="#292b2d" stroke-width="1.5"></path>
+
+  <circle cx="120" cy="120" r="118" stroke="#c6a45c" stroke-width="2"></circle>
+</svg>
