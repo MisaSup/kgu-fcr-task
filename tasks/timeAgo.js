@@ -1,23 +1,53 @@
-/*
-    task-timeAgo
-    Напишите функцию formatTimeAgo(date), которая принимает Date (или timestamp)
-    и возвращает "человеческое" описание времени относительно текущего момента.
-
-    Правила:
-    - меньше 1 минуты      -> "just now"
-    - меньше 1 часа        -> "N minutes ago"  (например "5 minutes ago", "1 minute ago")
-    - меньше 24 часов      -> "N hours ago"    (например "3 hours ago", "1 hour ago")
-    - меньше 2 суток       -> "yesterday"
-    - меньше 7 суток       -> "N days ago"     (например "3 days ago")
-    - 7 суток и больше     -> "DD.MM.YYYY"     (например "12.10.2023")
-
-    Подсказки:
-    - разницу удобно считать в миллисекундах: Date.now() - date.getTime()
-    - переведите миллисекунды в минуты/часы/дни и возьмите Math.floor
-    - не забудьте про склонение: "1 minute ago", но "2 minutes ago"
-    - для формата DD.MM.YYYY пригодятся getDate(), getMonth(), getFullYear()
-*/
-
 export const formatTimeAgo = (date) => {
+    const currentDate = Date.now();
+    const targetDate = new Date(date);
 
-}
+    const diff = currentDate - targetDate.getTime();
+
+    const SECOND = 1000;
+    const MINUTE = 60 * SECOND;
+    const HOUR = 60 * MINUTE;
+    const DAY = 24 * HOUR;
+
+    // Меньше одной минуты
+    if (diff < MINUTE) {
+        return 'just now';
+    }
+
+    // Меньше одного часа
+    if (diff < HOUR) {
+        const minutes = Math.floor(diff / MINUTE);
+
+        return minutes === 1
+            ? '1 minute ago'
+            : `${minutes} minutes ago`;
+    }
+
+    // Меньше 24 часов
+    if (diff < DAY) {
+        const hours = Math.floor(diff / HOUR);
+
+        return hours === 1
+            ? '1 hour ago'
+            : `${hours} hours ago`;
+    }
+
+    // Меньше двух суток
+    if (diff < 2 * DAY) {
+        return 'yesterday';
+    }
+
+    // Меньше семи суток
+    if (diff < 7 * DAY) {
+        const days = Math.floor(diff / DAY);
+
+        return `${days} days ago`;
+    }
+
+    // Семь суток и больше — DD.MM.YYYY
+    const day = String(targetDate.getDate()).padStart(2, '0');
+    const month = String(targetDate.getMonth() + 1).padStart(2, '0');
+    const year = targetDate.getFullYear();
+
+    return `${day}.${month}.${year}`;
+};
