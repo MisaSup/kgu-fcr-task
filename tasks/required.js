@@ -8,7 +8,11 @@
 */
 
 export const helloWorld = () => {
+    const message = "Hello, World!";
 
+    console.log(message);
+
+    return message;
 }
 
 /*
@@ -17,7 +21,7 @@ export const helloWorld = () => {
 */
 
 export const getString = (str) => {
-
+    return str;
 }
 
 /*
@@ -30,25 +34,25 @@ export const getString = (str) => {
 */
 
 export const getLength = (arr) => {
-
+    return arr.length;
 }
 
 export const getFirst = (arr) => {
-
+    return arr[0];
 }
 
 export const getLast = (arr) => {
-
+    return arr[arr.length - 1];
 }
 
 export const pushElement = (arr, elem) => {
-
+    arr.push(elem);
+    return arr;
 }
 
 export const popElement = (arr) => {
-
+    return arr.pop();
 }
-
 /*
     task-03 напишите функцию, которая принимает объект и склеивает из значений его свойст строку
     Используйте интерполяицию: https://code-basics.com/ru/languages/javascript/lessons/interpolation
@@ -65,7 +69,9 @@ export const popElement = (arr) => {
 */
 
 export const getAnimalDescription = (obj) => {
+    const { animal, legs, color } = obj;
 
+    return `The ${color} ${animal} has ${legs} legs`;
 }
 
 /*
@@ -73,11 +79,11 @@ export const getAnimalDescription = (obj) => {
 */
 
 export const getObjKeys = (obj) => {
-
+    return Object.keys(obj);
 }
 
 export const getObjValues = (obj) => {
-
+    return Object.values(obj);
 }
 
 /*
@@ -88,7 +94,10 @@ export const getObjValues = (obj) => {
 */
 
 export const patchObj = (obj, updates) => {
-
+    return {
+        ...obj,
+        ...updates
+    };
 }
 
 /*
@@ -98,7 +107,7 @@ export const patchObj = (obj, updates) => {
 */
 
 export const deleteItem = (arr, item) => {
-
+    return arr.filter(element => element !== item);
 }
 
 /*
@@ -106,7 +115,7 @@ export const deleteItem = (arr, item) => {
 */
 
 export const multiplyByTwo = (arr) => {
-
+    return arr.map(element => element * 2);
 }
 
 /*
@@ -121,7 +130,26 @@ export const multiplyByTwo = (arr) => {
 */
 
 export const getAssessments = (arr) => {
+    const assessments = {
+        5: 0,
+        4: 0,
+        3: 0,
+        2: 0
+    };
 
+    arr.forEach(count => {
+        if (count === 10) {
+            assessments[5]++;
+        } else if (count >= 8) {
+            assessments[4]++;
+        } else if (count >= 5) {
+            assessments[3]++;
+        } else {
+            assessments[2]++;
+        }
+    });
+
+    return assessments;
 }
 
 /*
@@ -132,11 +160,11 @@ export const getAssessments = (arr) => {
 */
 
 export const hasBoolean = (arr) => {
-
+    return arr.some(element => typeof element === "boolean");
 }
 
 export const isStringArray = (arr) => {
-
+    return arr.length > 0 && arr.every(element => typeof element === "string");
 }
 
 /*
@@ -149,7 +177,16 @@ export const isStringArray = (arr) => {
 */
 
 export const return2007 = (str) => {
-
+    return str
+        .replace(/в/gi, "ф")
+        .split("")
+        .reduce((result, char, index) => {
+            return result + (index % 2 === 0
+                ? char.toUpperCase()
+                : char.toLowerCase());
+        }, "")
+        .split("")
+        .join("") + ":*";
 }
 
 
