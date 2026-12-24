@@ -8,7 +8,9 @@
 */
 
 export const helloWorld = () => {
-
+    const greeting = "Hello, World!";
+    console.log(greeting);
+    return greeting;
 }
 
 /*
@@ -17,7 +19,7 @@ export const helloWorld = () => {
 */
 
 export const getString = (str) => {
-
+    return str;
 }
 
 /*
@@ -30,23 +32,24 @@ export const getString = (str) => {
 */
 
 export const getLength = (arr) => {
-
+    return arr.length;
 }
 
 export const getFirst = (arr) => {
-
+    return arr[0];
 }
 
 export const getLast = (arr) => {
-
+    return arr[arr.length - 1];
 }
 
 export const pushElement = (arr, elem) => {
-
+    arr.push(elem);
+    return arr;
 }
 
 export const popElement = (arr) => {
-
+    return arr.pop();
 }
 
 /*
@@ -65,7 +68,8 @@ export const popElement = (arr) => {
 */
 
 export const getAnimalDescription = (obj) => {
-
+    const { animal, legs, color } = obj;
+    return `The ${color} ${animal} has ${legs} legs`;
 }
 
 /*
@@ -73,11 +77,11 @@ export const getAnimalDescription = (obj) => {
 */
 
 export const getObjKeys = (obj) => {
-
+    return Object.keys(obj);
 }
 
 export const getObjValues = (obj) => {
-
+    return Object.values(obj);
 }
 
 /*
@@ -88,7 +92,7 @@ export const getObjValues = (obj) => {
 */
 
 export const patchObj = (obj, updates) => {
-
+    return { ...obj, ...updates };
 }
 
 /*
@@ -98,7 +102,7 @@ export const patchObj = (obj, updates) => {
 */
 
 export const deleteItem = (arr, item) => {
-
+    return arr.filter((el) => el !== item);
 }
 
 /*
@@ -106,7 +110,7 @@ export const deleteItem = (arr, item) => {
 */
 
 export const multiplyByTwo = (arr) => {
-
+    return arr.map((n) => n * 2);
 }
 
 /*
@@ -121,7 +125,15 @@ export const multiplyByTwo = (arr) => {
 */
 
 export const getAssessments = (arr) => {
-
+    return arr.reduce((acc, done) => {
+        let grade;
+        if (done === 10) grade = 5;
+        else if (done >= 8) grade = 4;
+        else if (done >= 5) grade = 3;
+        else grade = 2;
+        acc[grade] = (acc[grade] || 0) + 1;
+        return acc;
+    }, {});
 }
 
 /*
@@ -132,11 +144,12 @@ export const getAssessments = (arr) => {
 */
 
 export const hasBoolean = (arr) => {
-
+    return arr.some((el) => typeof el === "boolean");
 }
 
 export const isStringArray = (arr) => {
-
+    if (arr.length === 0) return false;
+    return arr.every((el) => typeof el === "string");
 }
 
 /*
@@ -149,7 +162,16 @@ export const isStringArray = (arr) => {
 */
 
 export const return2007 = (str) => {
-
+    return (
+    str
+        .split("")
+        .reduce((acc, char, index) => {
+            const replaced = char === "В" ? "Ф" : char === "в" ? "ф" : char;
+            acc.push(index % 2 === 0 ? replaced.toUpperCase() : replaced.toLowerCase());
+            return acc;
+        }, [])
+        .join("") + ":*"
+    );
 }
 
 
