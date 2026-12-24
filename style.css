@@ -8,7 +8,8 @@
   --shadow: 0 12px 32px rgba(20, 30, 60, 0.12);
 }
 
-#theme:checked ~ .page {
+#theme:checked ~ .page,
+:root:has(#theme:checked) {
   --bg: #0f1219;
   --surface: #171b25;
   --text: #eef1f7;
