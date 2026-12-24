@@ -1,85 +1,96 @@
-* {
+﻿:root {
+  --bg: #eef1f7;
+  --surface: #ffffff;
+  --text: #1b1f2a;
+  --muted: #5b6473;
+  --accent: #4f6ef7;
+  --border: #d7dce6;
+  --shadow: 0 12px 32px rgba(20, 30, 60, 0.12);
+}
+
+.theme-toggle {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.theme-toggle:checked + .page {
+  --bg: #0f1219;
+  --surface: #171b25;
+  --text: #eef1f7;
+  --muted: #9aa3b2;
+  --accent: #7c93ff;
+  --border: #2a3040;
+  --shadow: 0 12px 32px rgba(0, 0, 0, 0.5);
+}
+
+*,
+*::before,
+*::after {
   box-sizing: border-box;
 }
 
 body {
   margin: 0;
-  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-  background: #eef1f7;
-}
-
-.theme-toggle {
-  position: absolute;
-  width: 1px;
-  height: 1px;
-  opacity: 0;
-  pointer-events: none;
+  font-family: system-ui, -apple-system, sans-serif;
 }
 
 .page {
   min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  padding: 48px 20px 64px;
-  background: #eef1f7;
-  color: #1b1f2a;
-  transition: background-color 0.3s ease, color 0.3s ease;
+  padding: 32px 16px;
+  background: var(--bg);
+  color: var(--text);
+  transition: background-color 0.25s ease, color 0.25s ease;
 }
 
 .theme-switch {
-  position: relative;
-  display: inline-block;
-  width: 58px;
-  height: 32px;
-  margin-bottom: 40px;
+  display: inline-flex;
+  align-items: center;
+  width: 52px;
+  height: 28px;
+  padding: 3px;
   border-radius: 999px;
-  background: #d7dce6;
+  background: var(--border);
   cursor: pointer;
-  transition: background-color 0.3s ease;
+  position: relative;
+  transition: background-color 0.25s ease;
 }
 
-.theme-switch::before {
+.theme-switch::after {
   content: "";
-  position: absolute;
-  top: 3px;
-  left: 3px;
-  width: 26px;
-  height: 26px;
+  width: 22px;
+  height: 22px;
   border-radius: 50%;
-  background: #ffffff;
-  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
-  transition: transform 0.3s ease;
+  background: var(--surface);
+  box-shadow: var(--shadow);
+  transition: transform 0.25s ease;
 }
 
-#theme:checked ~ .page .theme-switch {
-  background: #4f6ef7;
+.theme-toggle:checked + .page .theme-switch {
+  background: var(--accent);
 }
 
-#theme:checked ~ .page .theme-switch::before {
-  transform: translateX(26px);
+.theme-toggle:checked + .page .theme-switch::after {
+  transform: translateX(24px);
 }
 
 .card {
-  width: 100%;
-  max-width: 420px;
-  padding: 32px;
-  border: 1px solid #d7dce6;
-  border-radius: 18px;
-  background: #ffffff;
-  box-shadow: 0 12px 32px rgba(20, 30, 60, 0.12);
-  transition: background-color 0.3s ease, border-color 0.3s ease;
+  max-width: 520px;
+  margin: 24px auto 0;
+  padding: 24px;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  box-shadow: var(--shadow);
 }
 
 h1 {
   margin: 0 0 8px;
-  font-size: 24px;
 }
 
 .lead {
-  margin: 0 0 24px;
-  color: #5b6473;
-  line-height: 1.5;
+  margin: 0 0 20px;
+  color: var(--muted);
 }
 
 .form {
@@ -91,15 +102,12 @@ h1 {
 .custom-checkbox {
   display: flex;
   align-items: center;
-  gap: 12px;
+  gap: 10px;
   cursor: pointer;
-  user-select: none;
 }
 
-.custom-checkbox input {
+.custom-checkbox input[type="checkbox"] {
   position: absolute;
-  width: 1px;
-  height: 1px;
   opacity: 0;
   pointer-events: none;
 }
@@ -109,11 +117,10 @@ h1 {
   flex: none;
   width: 24px;
   height: 24px;
-  border: 2px solid #d7dce6;
+  border: 2px solid var(--border);
   border-radius: 6px;
-  background: #ffffff;
-  transition: background-color 0.2s ease, border-color 0.2s ease,
-    outline-color 0.2s ease;
+  background: var(--surface);
+  transition: background-color 0.2s ease, border-color 0.2s ease, outline-color 0.2s ease;
 }
 
 .checkmark::after {
@@ -123,15 +130,15 @@ h1 {
   top: 2px;
   width: 5px;
   height: 10px;
-  border: solid #ffffff;
+  border: solid var(--surface);
   border-width: 0 2px 2px 0;
   transform: rotate(45deg) scale(0);
   transition: transform 0.2s ease;
 }
 
 .custom-checkbox input:checked + .checkmark {
-  background: #4f6ef7;
-  border-color: #4f6ef7;
+  background: var(--accent);
+  border-color: var(--accent);
 }
 
 .custom-checkbox input:checked + .checkmark::after {
@@ -139,6 +146,6 @@ h1 {
 }
 
 .custom-checkbox input:focus-visible + .checkmark {
-  outline: 3px solid #4f6ef7;
+  outline: 3px solid var(--accent);
   outline-offset: 3px;
 }
