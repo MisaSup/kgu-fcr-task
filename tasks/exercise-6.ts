@@ -1,28 +1,3 @@
-/*
-
-Intro:
-
-    Filtering was completely removed from the project.
-    It turned out that this feature was just not needed
-    for the end-user and we spent a lot of time just because
-    our office manager told us to do so. Next time we should
-    instead listen to the product management.
-
-    Anyway we have a new plan. CEO's friend Nick told us
-    that if we randomly swap user names from time to time
-    in the community, it would be very funny and the project
-    would definitely succeed!
-
-Exercise:
-
-    Implement swap which receives 2 persons and returns them in
-    the reverse order. The function itself is already
-    there, actually. We just need to provide it with proper types.
-    Also this function shouldn't necessarily be limited to just
-    Person types, lets type it so that it works with any two types
-    specified.
-
-*/
 
 interface User {
     type: 'user';
@@ -78,7 +53,7 @@ const users: User[] = [
     }
 ];
 
-export function swap(v1, v2) {
+export function swap<T1, T2>(v1: T1, v2: T2): [T2, T1] {
     return [v2, v1];
 }
 
@@ -118,7 +93,3 @@ function test5() {
 }
 
 [test1, test2, test3, test4, test5].forEach((test) => test());
-
-// In case you are stuck:
-// https://www.typescriptlang.org/docs/handbook/2/objects.html#tuple-types
-// https://www.typescriptlang.org/docs/handbook/2/generics.html
