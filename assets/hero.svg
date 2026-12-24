@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 650" fill="none">
+  <defs>
+    <linearGradient id="sky" x1="600" y1="0" x2="600" y2="650">
+      <stop stop-color="#111820"></stop>
+      <stop offset="1" stop-color="#343638"></stop>
+    </linearGradient>
+    <linearGradient id="mountain" x1="600" y1="180" x2="600" y2="560">
+      <stop stop-color="#687078"></stop>
+      <stop offset="1" stop-color="#252b30"></stop>
+    </linearGradient>
+    <linearGradient id="ground" x1="600" y1="430" x2="600" y2="650">
+      <stop stop-color="#343b3c"></stop>
+      <stop offset="1" stop-color="#111517"></stop>
+    </linearGradient>
+  </defs>
+
+  <!-- Небо -->
+  <rect width="1200" height="650" fill="url(#sky)"></rect>
+
+  <!-- Луна -->
+  <circle cx="890" cy="145" r="85" fill="#d5c9a9" opacity=".8"></circle>
+  <circle cx="920" cy="120" r="85" fill="#111820"></circle>
+
+  <!-- Звёзды -->
+  <g fill="#e5dfc9" opacity=".8">
+    <circle cx="140" cy="90" r="2"></circle>
+    <circle cx="280" cy="160" r="2"></circle>
+    <circle cx="430" cy="75" r="2"></circle>
+    <circle cx="700" cy="110" r="2"></circle>
+    <circle cx="1040" cy="75" r="2"></circle>
+    <circle cx="1100" cy="230" r="2"></circle>
+    <circle cx="540" cy="190" r="1.5"></circle>
+  </g>
+
+  <!-- Дальние горы -->
+  <path d="M0 390 L140 245 L245 340 L390 185 L535 365
+           L670 210 L820 365 L970 220 L1100 360 L1200 270
+           L1200 650 L0 650 Z" fill="#3c444b"></path>
+
+  <!-- Снежные вершины -->
+  <path d="M390 185 L350 260 L390 242 L415 270 L440 248 L470 290
+           L535 365 L465 315 L435 305 L410 280 L390 295 L370 260 Z" fill="#b5b8b2" opacity=".65"></path>
+  <path d="M670 210 L625 280 L670 260 L700 290 L730 270 L770 315
+           L820 365 L755 320 L725 305 L700 280 L680 295 L650 260 Z" fill="#c2c3bd" opacity=".55"></path>
+  <path d="M970 220 L930 285 L970 267 L1000 300 L1030 280 L1070 320
+           L1100 360 L1040 325 L1010 310 L990 285 Z" fill="#c2c3bd" opacity=".5"></path>
+
+  <!-- Замок -->
+  <g fill="#171c20" stroke="#747b7c" stroke-width="3">
+    <path d="M730 400 L730 290 L770 290 L770 260 L790 260 L790 290
+             L830 290 L830 400 Z"></path>
+    <path d="M820 400 L820 320 L860 320 L860 285 L880 285 L880 320
+             L920 320 L920 400 Z"></path>
+    <path d="M700 400 L700 340 L735 340 L735 400 Z"></path>
+    <path d="M915 400 L915 345 L950 345 L950 400 Z"></path>
+  </g>
+
+  <g fill="#c6a45c" opacity=".65">
+    <rect x="750" y="315" width="10" height="25"></rect>
+    <rect x="840" y="345" width="10" height="25"></rect>
+    <rect x="900" y="345" width="10" height="25"></rect>
+    <rect x="715" y="355" width="9" height="20"></rect>
+  </g>
+
+  <!-- Земля -->
+  <path d="M0 440 Q250 390 480 445 Q760 390 1200 440
+           L1200 650 L0 650 Z" fill="url(#ground)"></path>
+
+  <!-- Ведьмак -->
+  <g transform="translate(330 300)">
+    <!-- Плащ -->
+    <path d="M85 95 L45 165 L5 310 L220 310 L180 165 L145 95 Z" fill="#171b1e" stroke="#555d60" stroke-width="3"></path>
+
+    <!-- Голова -->
+    <path d="M90 10 L145 10 L155 80 L80 80 Z" fill="#c3b9a5"></path>
+    <path d="M78 20 Q105 -5 150 20 L158 55 L140 35
+             L125 55 L108 35 L88 58 Z" fill="#d5d7d1"></path>
+
+    <!-- Туловище -->
+    <path d="M80 80 L145 80 L180 180 L45 180 Z" fill="#44494b" stroke="#777b78" stroke-width="3"></path>
+
+    <!-- Руки -->
+    <path d="M80 95 L40 170 L60 185 L100 125 Z" fill="#77736a"></path>
+    <path d="M145 95 L185 170 L165 185 L130 125 Z" fill="#77736a"></path>
+
+    <!-- Меч -->
+    <path d="M190 150 L300 -90 L310 -85 L210 160 Z" fill="#c5c8c3" stroke="#e1dfd5" stroke-width="2"></path>
+    <path d="M177 157 L220 174" stroke="#c6a45c" stroke-width="8" stroke-linecap="round"></path>
+    <path d="M190 150 L177 157" stroke="#272b2e" stroke-width="10" stroke-linecap="round"></path>
+
+    <!-- Ноги -->
+    <path d="M75 175 L65 310 L110 310 L120 185 Z" fill="#22272a"></path>
+    <path d="M125 185 L145 310 L190 310 L160 175 Z" fill="#22272a"></path>
+
+    <!-- Медальон -->
+    <path d="M112 115 L125 130 L112 148 L99 130 Z" fill="#c6a45c" stroke="#e4e0d4" stroke-width="2"></path>
+  </g>
+
+  <!-- Декоративная виньетка -->
+  <rect width="1200" height="650" fill="url(#sky)" opacity=".08"></rect>
+  <path d="M0 0 H1200 V650 H0 Z" stroke="#c6a45c" stroke-width="3" opacity=".5"></path>
+</svg>

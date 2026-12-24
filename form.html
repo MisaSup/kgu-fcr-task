@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Анкета ведьмака — Путь Волка</title>
+  <meta name="description" content="Заполните анкету участника сообщества поклонников Ведьмака 3.">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="Логотип Пути Волка">
+        <span>Путь Волка</span>
+      </a>
+
+      <span class="header-badge">The Witcher 3</span>
+
+      <nav class="main-nav" aria-label="Основная навигация">
+        <a href="index.html">Главная</a>
+        <a href="profile.html">Профиль</a>
+        <a href="form.html" aria-current="page">Анкета</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container page-content">
+
+    <section class="page-intro">
+      <p class="eyebrow">Стань частью сообщества</p>
+      <h1>Анкета ведьмака</h1>
+      <p>
+        Расскажи о себе, выбери школу ведьмаков и поделись своими
+        предпочтениями в мире Ведьмака.
+      </p>
+    </section>
+
+    <section class="card form-card">
+      <form action="#" method="post">
+
+        <fieldset>
+          <legend>Личные данные</legend>
+
+          <div class="form-grid">
+
+            <div class="field">
+              <label for="name">Имя</label>
+              <input
+                type="text"
+                id="name"
+                name="name"
+                placeholder="Например, Геральт"
+                required
+              >
+            </div>
+
+            <div class="field">
+              <label for="nickname">Прозвище</label>
+              <input
+                type="text"
+                id="nickname"
+                name="nickname"
+                placeholder="Например, Белый Волк"
+                required
+              >
+            </div>
+
+            <div class="field">
+              <label for="email">Электронная почта</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="example@mail.com"
+                required
+              >
+            </div>
+
+            <div class="field">
+              <label for="password">Пароль</label>
+              <input
+                type="password"
+                id="password"
+                name="password"
+                placeholder="Введите пароль"
+                minlength="6"
+                required
+              >
+            </div>
+
+            <div class="field">
+              <label for="age">Возраст</label>
+              <input
+                type="number"
+                id="age"
+                name="age"
+                min="16"
+                max="120"
+                placeholder="Ваш возраст"
+                required
+              >
+            </div>
+
+            <div class="field">
+              <label for="birthday">Дата рождения</label>
+              <input
+                type="date"
+                id="birthday"
+                name="birthday"
+                required
+              >
+            </div>
+
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Предпочтения в мире Ведьмака</legend>
+
+          <div class="form-grid">
+
+            <div class="field">
+              <label for="school">Школа ведьмаков</label>
+              <select id="school" name="school" required>
+                <option value="">Выберите школу</option>
+                <option value="wolf">Школа Волка</option>
+                <option value="cat">Школа Кота</option>
+                <option value="bear">Школа Медведя</option>
+                <option value="griffin">Школа Грифона</option>
+                <option value="viper">Школа Змеи</option>
+                <option value="manticore">Школа Мантикоры</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="region">Любимый регион</label>
+              <select id="region" name="region" required>
+                <option value="">Выберите регион</option>
+                <option value="white-orchard">Белый Сад</option>
+                <option value=" velen">Велен</option>
+                <option value="novigrad">Новиград</option>
+                <option value="skellige">Скеллиге</option>
+                <option value="kaer-morhen">Каэр Морхен</option>
+                <option value="Toussaint">Туссент</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="orders">Количество выполненных заказов</label>
+              <input
+                type="number"
+                id="orders"
+                name="orders"
+                min="0"
+                max="9999"
+                value="0"
+              >
+            </div>
+
+            <div class="field">
+              <label for="character">Любимый персонаж</label>
+              <select id="character" name="character">
+                <option value="geralt">Геральт</option>
+                <option value="yennefer">Йеннифэр</option>
+                <option value="ciri">Цири</option>
+                <option value="triss">Трисс</option>
+                <option value="vesemir">Весемир</option>
+                <option value="dandelion">Лютик</option>
+              </select>
+            </div>
+
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Стиль игры</legend>
+
+          <p class="field-hint">
+            Какой подход к сражениям тебе ближе?
+          </p>
+
+          <div class="choice-group">
+
+            <label class="choice">
+              <input
+                type="radio"
+                name="playstyle"
+                value="swords"
+                checked
+              >
+              <span>Мечи и ближний бой</span>
+            </label>
+
+            <label class="choice">
+              <input
+                type="radio"
+                name="playstyle"
+                value="alchemy"
+              >
+              <span>Алхимия и зелья</span>
+            </label>
+
+            <label class="choice">
+              <input
+                type="radio"
+                name="playstyle"
+                value="signs"
+              >
+              <span>Знаки и магия</span>
+            </label>
+
+          </div>
+        </fieldset>
+
+        <fieldset>
+          <legend>Дополнительная информация</legend>
+
+          <div class="field">
+            <label for="about">Расскажи о себе</label>
+            <textarea
+              id="about"
+              name="about"
+              rows="5"
+              placeholder="Какие приключения в мире Ведьмака тебе запомнились больше всего?"
+            ></textarea>
+          </div>
+
+          <div class="choice-group">
+
+            <label class="choice">
+              <input
+                type="checkbox"
+                id="newsletter"
+                name="newsletter"
+                value="yes"
+              >
+              <span>Хочу получать новости сообщества</span>
+            </label>
+
+            <label class="choice">
+              <input
+                type="checkbox"
+                id="agreement"
+                name="agreement"
+                value="yes"
+                required
+              >
+              <span>Я согласен с правилами сообщества</span>
+            </label>
+
+          </div>
+        </fieldset>
+
+        <div class="form-actions">
+          <button type="submit" class="button button-primary">
+            Отправить анкету
+          </button>
+
+          <button type="reset" class="button button-secondary">
+            Очистить форму
+          </button>
+        </div>
+
+      </form>
+    </section>
+
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+
+      <div class="footer-brand">
+        <img src="assets/logo.svg" alt="Логотип Пути Волка">
+        <span>Путь Волка</span>
+      </div>
+
+      <nav class="footer-nav" aria-label="Навигация в подвале">
+        <a href="index.html">Главная</a>
+        <a href="profile.html">Профиль</a>
+        <a href="form.html">Анкета</a>
+      </nav>
+
+      <div class="footer-contact">
+        <p>Связь с нами:</p>
+        <a href="mailto:witcherclub@example.com">
+          witcherclub@example.com
+        </a>
+      </div>
+
+      <p class="copyright">
+        © 2026 Путь Волка. Все права защищены.
+      </p>
+
+    </div>
+  </footer>
+
+</body>
+</html>

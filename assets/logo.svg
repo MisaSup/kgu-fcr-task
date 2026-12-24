@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 80" fill="none">
+  <g transform="translate(8 5)">
+    <path d="M35 3 L45 17 L62 12 L55 29 L65 43 L47 44 L35 61 L23 44 L5 43 L15 29 L8 12 L25 17 Z" stroke="#c6a45c" stroke-width="2.5" stroke-linejoin="round"></path>
+    <path d="M20 24 L28 29 L35 23 L42 29 L50 24 L46 40 L35 48 L24 40 Z" stroke="#e4e0d4" stroke-width="2" stroke-linejoin="round"></path>
+    <path d="M27 33 L32 35 M43 35 L48 33 M32 41 L35 44 L38 41" stroke="#c6a45c" stroke-width="2" stroke-linecap="round"></path>
+    <path d="M35 3 V-1 M5 43 L0 48 M65 43 L70 48" stroke="#c6a45c" stroke-width="2" stroke-linecap="round"></path>
+  </g>
+  <text x="88" y="37" fill="#e4e0d4" font-family="Georgia, serif" font-size="25" font-weight="bold" letter-spacing="1">ПУТЬ ВОЛКА</text>
+  <text x="90" y="57" fill="#c6a45c" font-family="Georgia, serif" font-size="10" letter-spacing="3">СООБЩЕСТВО ВЕДЬМАКОВ</text>
+</svg>
