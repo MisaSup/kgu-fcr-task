@@ -1,0 +1,125 @@
+﻿* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: #0f1219;
+  color: #eef1f7;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  display: flex;
+  justify-content: center;
+}
+
+.phone {
+  width: 430px;
+  min-height: 932px;
+  background: #171b25;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  border-left: 1px solid #2b3245;
+  border-right: 1px solid #2b3245;
+}
+
+header, footer {
+  padding: 14px 18px;
+  background: #11151e;
+  border-bottom: 1px solid #2b3245;
+}
+
+footer {
+  border-top: 1px solid #2b3245;
+  border-bottom: none;
+  font-size: 13px;
+  color: #b7c0d4;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 700;
+}
+
+.brand img {
+  width: 28px;
+  height: 28px;
+  border-radius: 6px;
+}
+
+nav {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+
+nav a {
+  color: #dbe3ff;
+  text-decoration: none;
+  padding: 6px 10px;
+  border-radius: 8px;
+  background: #22293a;
+  font-size: 13px;
+}
+
+main {
+  padding: 18px;
+  flex: 1;
+}
+
+.card {
+  background: #1f2534;
+  border: 1px solid #2f384e;
+  border-radius: 14px;
+  padding: 16px;
+  margin-bottom: 14px;
+}
+
+.avatar {
+  width: 84px;
+  height: 84px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid #7c93ff;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+label {
+  font-size: 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.inline {
+  flex-direction: row;
+  align-items: center;
+  gap: 8px;
+}
+
+input, select, textarea, button {
+  padding: 9px 11px;
+  border-radius: 8px;
+  border: 1px solid #3a4561;
+  background: #121620;
+  color: #eef1f7;
+  font-size: 14px;
+}
+
+button[type="submit"] {
+  background: #7c93ff;
+  color: #0d1018;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 6px;
+}
