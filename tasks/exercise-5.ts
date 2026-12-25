@@ -85,9 +85,11 @@ export function logPerson(person: Person) {
     console.log(` - ${person.name}, ${person.age}, ${additionalInformation}`);
 }
 
-export function filterUsers(persons: Person[], criteria: User): User[] {
+type UserCriteria = Partial<Omit<User, 'type'>>;
+
+export function filterUsers(persons: Person[], criteria: UserCriteria): User[] {
+    const criteriaKeys = Object.keys(criteria) as (keyof UserCriteria)[];
     return persons.filter(isUser).filter((user) => {
-        const criteriaKeys = Object.keys(criteria) as (keyof User)[];
         return criteriaKeys.every((fieldName) => {
             return user[fieldName] === criteria[fieldName];
         });
