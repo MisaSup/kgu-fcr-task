@@ -1,0 +1,8 @@
+{
+  "dependencies": {
+    "@mantine/core": "^9.9.2",
+    "@mantine/hooks": "^9.9.2",
+    "zod": "^4.6.7",
+    "zustand": "^5.1.1"
+  }
+}
