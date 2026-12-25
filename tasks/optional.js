@@ -8,7 +8,8 @@
 */
 
 export const factorial = (n) => {
-
+    if (!Number.isInteger(n) || n < 0) throw new RangeError('Expected a non-negative integer');
+    return n === 0 ? 1 : n * factorial(n - 1);
 }
 
 /*
@@ -21,8 +22,10 @@ export const factorial = (n) => {
     fibonacci(10) -> 55
 */
 
-export const fibonacci = (index) => {
-
+export const fibonacci = (index, current = 0, next = 1) => {
+    if (index < 0 || !Number.isInteger(index)) return -1;
+    if (index === 0) return current;
+    return fibonacci(index - 1, next, current + next);
 }
 
 /*
@@ -33,7 +36,8 @@ export const fibonacci = (index) => {
 */
 
 export const isFalsy = (value) => {
-    
+    // По тестам предикат возвращает true именно для falsy-значений.
+    return !value;
 }
 
 /*
@@ -46,7 +50,7 @@ export const isFalsy = (value) => {
 */
 
 export const palindrome = (str) => {
-
+    return [...str].reverse().join('') === str;
 }
 
 /*
@@ -65,7 +69,12 @@ export const palindrome = (str) => {
 */
 
 export const keepRepeated = (str) => {
-
+    const counts = new Map();
+    for (const char of str) {
+        const key = char.toLowerCase();
+        counts.set(key, (counts.get(key) ?? 0) + 1);
+    }
+    return [...str].filter(char => counts.get(char.toLowerCase()) > 1).join('');
 }
 
 /*
@@ -84,6 +93,15 @@ export const keepRepeated = (str) => {
 */
 
 export const uniqueChars = (str) => {
-
+    const seen = new Set();
+    let result = '';
+    for (const char of str) {
+        const key = char.toLowerCase();
+        if (!seen.has(key)) {
+            seen.add(key);
+            result += char;
+        }
+    }
+    return result;
 }
 
