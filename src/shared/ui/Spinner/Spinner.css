@@ -1,0 +1,16 @@
+.spinner {
+  width: 20px;
+  height: 20px;
+  border: 3px solid #cfddff;
+  border-top-color: #2958db;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .spinner { animation: none; }
+}
