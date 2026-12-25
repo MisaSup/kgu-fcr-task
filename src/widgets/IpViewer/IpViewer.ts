@@ -1,11 +1,11 @@
-const IpViewer = () => {
+﻿const IpViewer = (): string => {
   return `
     <section class="ip-viewer">
       <div class="ip-viewer__result" data-ip-result>
-        IP ещё не загружен
+        IP не определён
       </div>
       <button class="ip-viewer__button" type="button" data-ip-show>
-        Показать мой IP
+        Показать IP
       </button>
     </section>
   `;
