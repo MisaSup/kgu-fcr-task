@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Maya Chen · Frontend Developer</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="card" tabindex="0" aria-label="Maya Chen's profile">
+    <div class="card-front">
+      <img src="avatar.svg" alt="Portrait of Maya in round glasses" width="100" height="100" />
+      <h1>Maya Chen</h1>
+      <span>Frontend Developer</span>
+    </div>
+    <div class="card-back">
+      <h2>About me</h2>
+      <p>I build accessible web interfaces and draw tiny illustrations for them.</p>
+      <button type="button" popovertarget="tools">My toolkit</button>
+      <div id="tools" popover>
+        <h3>My toolkit</h3>
+        <p>HTML, CSS, TypeScript and SVG</p>
+        <button type="button" popovertarget="tools" popovertargetaction="hide">Close</button>
+      </div>
+    </div>
+  </main>
+</body>
+</html>
