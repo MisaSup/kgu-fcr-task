@@ -1,5 +1,4 @@
 /*
-
 Intro:
 
     We are starting a small community of users. For performance
@@ -13,31 +12,22 @@ Intro:
 Exercise:
 
     Given the data, define the interface "User" and use it accordingly.
-
 */
 
-export type User = unknown;
+export interface User {
+    name: string;
+    age: number;
+    occupation: string;
+}
 
-export const users: unknown[] = [
-    {
-        name: 'Max Mustermann',
-        age: 25,
-        occupation: 'Chimney sweep'
-    },
-    {
-        name: 'Kate Müller',
-        age: 23,
-        occupation: 'Astronaut'
-    }
+export const users: User[] = [
+    { name: 'Max Mustermann', age: 25, occupation: 'Chimney sweep' },
+    { name: 'Kate Müller', age: 23, occupation: 'Astronaut' }
 ];
 
-export function logPerson(user: unknown) {
+export function logPerson(user: User): void {
     console.log(` - ${user.name}, ${user.age}`);
 }
 
 console.log('Users:');
 users.forEach(logPerson);
-
-
-// In case you are stuck:
-// https://www.typescriptlang.org/docs/handbook/2/objects.html
